@@ -40,7 +40,10 @@ PRISMS_PF_BEGIN_NAMESPACE
 class MPIInitFinalize : public dealii::Utilities::MPI::MPI_InitFinalize
 {
 public:
-  MPIInitFinalize(int &argc, char **&argv, unsigned int _max_n_threads = 0);
+  MPIInitFinalize(int         &argc,
+                  char      **&argv,
+                  unsigned int _max_n_threads = 0,
+                  bool         quiet          = false);
 
   ~MPIInitFinalize();
 
