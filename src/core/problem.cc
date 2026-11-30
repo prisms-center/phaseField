@@ -397,10 +397,7 @@ Problem<dim, degree, number>::solve()
         break;
       case 2: // exit early because NaN
               // TODO: Use assertion to throw
-        if (dealii::Utilities::MPI::this_mpi_process(MPI_COMM_WORLD) == 0)
-          {
-            throw ExcNaN("Exiting early.\n");
-          }
+        throw ExcNaN("Exiting early.\n");
         break;
       case 3: // exit triggered by user
         Logger::reset_indent();
