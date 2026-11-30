@@ -4,6 +4,7 @@
 #pragma once
 
 #include <deal.II/base/exceptions.h>
+#include <deal.II/base/mpi.h>
 
 #include <prismspf/core/types.h>
 
@@ -38,7 +39,9 @@ private:
 public:
   // Constructor to store a custom message
   explicit ExcNaN(const std::string &msg = "")
-    : message("PRISMS-PF detected somewhere that a value was NaN.\n" + msg)
+    : message(!dealii::Utilities::MPI::this_mpi_process(MPI_COMM_WORLD)
+                ? "PRISMS-PF detected somewhere that a value was NaN.\n" + msg
+                : "")
   {}
 
   // Overriding the virtual what() method
