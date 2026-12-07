@@ -52,9 +52,7 @@ create_reader(
                       "-D PRISMS_PF_WITH_VTK=ON"));
 #endif
       case InitialConditionFile::DataFormatType::FlatBinary:
-        return std::make_shared<ReadBinary<dim, number>>(ic_file,
-                                                         spatial_discretization,
-                                                         global_rtree);
+        return std::make_shared<ReadBinary<dim, number>>(ic_file, spatial_discretization);
       default:
         UNREACHABLE("Invalid DataFormatType", ic_file.format);
     }

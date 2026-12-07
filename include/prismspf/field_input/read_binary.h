@@ -32,10 +32,8 @@ public:
   /**
    * @brief Constructor
    */
-  ReadBinary(
-    const InitialConditionFile       &_ic_file,
-    const SpatialDiscretization<dim> &_spatial_discretization,
-    const dealii::RTree<std::pair<dealii::BoundingBox<dim>, unsigned int>> &global_rtree);
+  ReadBinary(const InitialConditionFile       &_ic_file,
+             const SpatialDiscretization<dim> &_spatial_discretization);
 
   /**
    * @brief Print the binary file to text for debugging
@@ -112,8 +110,7 @@ private:
 template <unsigned int dim, typename number>
 inline ReadBinary<dim, number>::ReadBinary(
   const InitialConditionFile       &_ic_file,
-  const SpatialDiscretization<dim> &_spatial_discretization,
-  const dealii::RTree<std::pair<dealii::BoundingBox<dim>, unsigned int>> &global_rtree)
+  const SpatialDiscretization<dim> &_spatial_discretization)
   : ReadFieldBase<dim, number>(_ic_file, _spatial_discretization)
 {
   // Make sure the dataset format is correct
