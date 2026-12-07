@@ -67,10 +67,9 @@ public:
   /**
    * @brief Constructor.
    */
-  ReadInitialCondition(std::string                       _field_name,
-                       const TensorRank                 &_field_type,
-                       const InitialConditionFile       &ic_file,
-                       const SpatialDiscretization<dim> &spatial_discretization);
+  ReadInitialCondition(std::string                                 _field_name,
+                       const TensorRank                           &_field_type,
+                       std::shared_ptr<ReadFieldBase<dim, number>> reader);
 
   /**
    * @brief Scalar/Vector value.

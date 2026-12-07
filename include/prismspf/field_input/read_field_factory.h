@@ -32,15 +32,18 @@ enum class Type
 
 template <unsigned int dim, typename number>
 std::shared_ptr<ReadFieldBase<dim, number>>
-create_reader(const InitialConditionFile       &ic_file,
-              const SpatialDiscretization<dim> &spatial_discretization)
+create_reader(
+  const InitialConditionFile       &ic_file,
+  const SpatialDiscretization<dim> &spatial_discretization,
+  const dealii::RTree<std::pair<dealii::BoundingBox<dim>, unsigned int>> &global_rtree)
 {
   switch (ic_file.format)
     {
       case InitialConditionFile::DataFormatType::VTKUnstructuredGrid:
 #ifdef PRISMS_PF_WITH_VTK
         return std::make_shared<ReadUnstructuredVTK<dim, number>>(ic_file,
-                                                                  spatial_discretization);
+                                                                  spatial_discretization,
+                                                                  global_rtree);
 #else
         AssertThrow(false,
                     dealii::ExcMessage(
@@ -49,7 +52,9 @@ create_reader(const InitialConditionFile       &ic_file,
                       "-D PRISMS_PF_WITH_VTK=ON"));
 #endif
       case InitialConditionFile::DataFormatType::FlatBinary:
-        return std::make_shared<ReadBinary<dim, number>>(ic_file, spatial_discretization);
+        return std::make_shared<ReadBinary<dim, number>>(ic_file,
+                                                         spatial_discretization,
+                                                         global_rtree);
       default:
         UNREACHABLE("Invalid DataFormatType", ic_file.format);
     }

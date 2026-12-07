@@ -22,8 +22,13 @@
 
 #include <prismspf/utilities/timer.h>
 
+#include "prismspf/core/initial_conditions.h"
+#include "prismspf/core/types.h"
+#include "prismspf/field_input/read_field_factory.h"
+
 #include <algorithm>
 #include <filesystem>
+#include <mpi.h>
 
 PRISMS_PF_BEGIN_NAMESPACE
 
@@ -104,10 +109,10 @@ namespace
     return std::any_of(solve_blocks.begin(),
                        solve_blocks.end(),
                        [](const SolveBlock &solve_block)
-                       {
-                         return solve_block.linear_solver_parameters.preconditioner ==
-                                GMG;
-                       });
+                         {
+                           return solve_block.linear_solver_parameters.preconditioner ==
+                                  GMG;
+                         });
   }
 
   template <unsigned int dim, unsigned int degree, typename number>
@@ -337,6 +342,90 @@ Problem<dim, degree, number>::init_system()
 
 template <unsigned int dim, unsigned int degree, typename number>
 void
+Problem<dim, degree, number>::read_all_ic_files()
+{
+  constexpr unsigned int max_boxes = 16;
+  Timer::Scope           read_ic_files("Read initial conditions from files");
+
+  const UserInputParameters<dim> &user_inputs   = *user_inputs_ptr;
+  const auto                     &ic_parameters = user_inputs.input_parameters;
+
+  // Check whether we even need to read any files
+  if (ic_parameters.initial_condition_files.size() > 0)
+    {
+      Logger::instance() << "Reading initial condition files...\n" << std::flush;
+
+      // Create and share a bounding box description of the locally-owned cells, enabling
+      // distribution of the input fields to the appropriate MPI ranks
+      std::vector<dealii::BoundingBox<dim>> local_boxes =
+        dealii::GridTools::compute_mesh_predicate_bounding_box(
+          solve_context.get_triangulation_manager().get_triangulation(),
+          dealii::IteratorFilters::LocallyOwnedCell(),
+          1,
+          true,
+          max_boxes);
+
+      // Extend each box slightly to account for points that fall exactly on the edges
+      for (auto box : local_boxes)
+        {
+          // TODO (pdstaubl): Do we need to extend a bit further (say, 1 voxel size)?
+          box.extend(Defaults::tolerance<number>);
+        }
+
+      const auto global_rtree =
+        dealii::GridTools::build_global_description_tree(local_boxes, MPI_COMM_WORLD);
+
+      Logger::instance() << "Global RTree construction complete" << std::endl;
+
+      const auto field_indices = field_index_map(solve_context.get_field_attributes());
+
+      // Load files one at a time
+      for (const auto &ic_file : ic_parameters.initial_condition_files)
+        {
+          Logger::instance() << "Reading file " << ic_file.file_name << std::endl;
+
+          // Create a reader of the appropriate type; the constructor reads the file
+          // Currently, for VTK this reads the file on rank 0 and distributes the data.
+          // For flat binary, the file is read on every process as before.
+          auto reader = create_reader<dim, number>(ic_file,
+                                                   user_inputs.spatial_discretization,
+                                                   global_rtree);
+
+          MPI_Barrier(MPI_COMM_WORLD);
+
+          Logger::instance() << " ... File read, assigning values." << std::endl;
+
+          // Loop over the fields in this file and assign each
+          for (unsigned int i = 0; i < ic_file.simulation_variable_names.size(); i++)
+            {
+              AssertThrow(field_indices.contains(ic_file.simulation_variable_names[i]),
+                          dealii::ExcMessage(
+                            "The input parameters specify loading a field named " +
+                            ic_file.simulation_variable_names[i] +
+                            ", but the field attributes list contains no such field."));
+
+              Types::Index global_index =
+                field_indices.at(ic_file.simulation_variable_names[i]);
+
+              solve_context.get_solution_indexer().get_solution_vector(global_index).zero_out_ghost_values();
+              dealii::VectorTools::interpolate(
+                  SystemWide<dim, degree>::mapping,
+                  solve_context.get_dof_manager().get_field_dof_handler(global_index),
+                  ReadInitialCondition<dim, number>(
+                    ic_file.file_variable_names[i],
+                    solve_context.get_field_attributes()[global_index].field_type,
+                    reader),
+                  solve_context.get_solution_indexer().get_solution_vector(global_index));
+            }
+        }
+    }
+
+  Logger::instance() << LogFormatter::success("Finished reading initial condition files")
+                     << std::endl;
+}
+
+template <unsigned int dim, unsigned int degree, typename number>
+void
 Problem<dim, degree, number>::solve()
 {
   int exit_status = 0;
@@ -357,6 +446,9 @@ Problem<dim, degree, number>::solve()
         "AMR cannot be enabled when using multigrid preconditioners currently."));
 
     init_system();
+
+    // Read all initial condition files and handle distribution of initial values
+    read_all_ic_files();
 
     // Main time-stepping loop
     Logger::instance() << LogFormatter::section("Time-stepping Loop") << std::endl;

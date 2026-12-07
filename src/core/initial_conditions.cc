@@ -62,14 +62,13 @@ InitialCondition<dim, degree, number>::vector_value(const dealii::Point<dim> &p,
 
 template <unsigned int dim, typename number>
 ReadInitialCondition<dim, number>::ReadInitialCondition(
-  std::string                       _field_name,
-  const TensorRank                 &_field_type,
-  const InitialConditionFile       &ic_file,
-  const SpatialDiscretization<dim> &spatial_discretization)
+  std::string                                 _field_name,
+  const TensorRank                           &_field_type,
+  std::shared_ptr<ReadFieldBase<dim, number>> _reader)
   : dealii::Function<dim, number>((_field_type == TensorRank::Vector) ? dim : 1)
   , field_name(_field_name)
   , field_type(_field_type)
-  , reader(create_reader<dim, number>(ic_file, spatial_discretization))
+  , reader(_reader)
 {}
 
 template <unsigned int dim, typename number>

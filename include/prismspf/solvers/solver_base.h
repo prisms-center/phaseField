@@ -194,18 +194,7 @@ public:
                         solve_context->get_field_attributes()[global_index].name);
             if (name_it != initial_condition_file.simulation_variable_names.end())
               {
-                // Found in file - read from file
-                solutions.get_solution_vector(global_index).zero_out_ghost_values();
-                dealii::VectorTools::interpolate(
-                  SystemWide<dim, degree>::mapping,
-                  solve_context->get_dof_manager().get_field_dof_handler(global_index),
-                  ReadInitialCondition<dim, number>(
-                    *name_it,
-                    solve_context->get_field_attributes()[global_index].field_type,
-                    initial_condition_file,
-                    solve_context->get_user_inputs().spatial_discretization),
-                  solutions.get_solution_vector(global_index));
-
+                // Found in file - already initialized
                 initialized_from_file = true;
                 break; // Stop searching once found
               }

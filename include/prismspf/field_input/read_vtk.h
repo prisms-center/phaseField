@@ -4,17 +4,22 @@
 #pragma once
 
 #include <deal.II/base/point.h>
+#include <deal.II/grid/grid_in.h>
 #include <deal.II/lac/vector.h>
 
 #include <prismspf/field_input/read_field_base.h>
 
+#include <string>
+
 #include <vtkCellLocator.h>
 #include <vtkDataArray.h>
+#include <vtkExtractCells.h>
 #include <vtkGenericCell.h>
 #include <vtkNew.h>
 #include <vtkPointData.h>
 #include <vtkUnstructuredGrid.h>
 #include <vtkUnstructuredGridReader.h>
+#include <vtkUnstructuredGridWriter.h>
 
 PRISMS_PF_BEGIN_NAMESPACE
 
@@ -25,23 +30,25 @@ public:
   /**
    * @brief Constructor
    */
-  ReadUnstructuredVTK(const InitialConditionFile       &_ic_file,
-                      const SpatialDiscretization<dim> &_spatial_discretization);
+  ReadUnstructuredVTK(
+    const InitialConditionFile       &_ic_file,
+    const SpatialDiscretization<dim> &_spatial_discretization,
+    const dealii::RTree<std::pair<dealii::BoundingBox<dim>, unsigned int>> &global_rtree);
 
   /**
-   * @brief Get the vtk output
+   * @brief Get the vtk output (this rank's portion only)
    */
   vtkUnstructuredGrid *
   get_output();
 
   /**
-   * @brief Get the number of points
+   * @brief Get the number of points in the entire input file
    */
   [[nodiscard]] dealii::types::global_dof_index
   get_n_points() const;
 
   /**
-   * @brief Get the number of cells
+   * @brief Get the number of cells in the entire input file
    */
   [[nodiscard]] dealii::types::global_dof_index
   get_n_cells() const;
@@ -79,18 +86,29 @@ public:
                    const std::string        &vector_name) override;
 
 private:
-  /**
-   * @brief Reader for the vtk file
-   */
-  vtkNew<vtkUnstructuredGridReader> reader;
+  inline std::vector<std::string>
+  get_point_data_names(unsigned int n_components);
+
+  inline std::string
+  point_to_string(const dealii::Point<dim> &point);
 
   /**
-   * @brief Number of points.
+   * @brief Contains this rank's portion of the mesh and point data
+   */
+  vtkNew<vtkUnstructuredGrid> data;
+
+  /**
+   * @brief Locator for interpolation
+   */
+  vtkNew<vtkCellLocator> cell_locator;
+
+  /**
+   * @brief Number of points (total, in the entire input file)
    */
   dealii::types::global_dof_index n_points;
 
   /**
-   * @brief Number of cells.
+   * @brief Number of cells (total, in the entire input file)
    */
   dealii::types::global_dof_index n_cells;
 
@@ -118,74 +136,184 @@ private:
 template <unsigned int dim, typename number>
 ReadUnstructuredVTK<dim, number>::ReadUnstructuredVTK(
   const InitialConditionFile       &_ic_file,
-  const SpatialDiscretization<dim> &_spatial_discretization)
+  const SpatialDiscretization<dim> &_spatial_discretization,
+  const dealii::RTree<std::pair<dealii::BoundingBox<dim>, unsigned int>> &global_rtree)
   : ReadFieldBase<dim, number>(_ic_file, _spatial_discretization)
 {
-  // Create a reader for the vtk file and update it
-  // vtkNew is a smart pointer so we don't need to manage it with delete
-  reader = vtkNew<vtkUnstructuredGridReader>();
-  reader->SetFileName(this->ic_file.file_name.c_str());
-  reader->Update();
+  // Read the file only on rank 0, then use the global RTree to distribute subsets of
+  // the data to each other MPI rank.
+  unsigned int my_rank = dealii::Utilities::MPI::this_mpi_process(MPI_COMM_WORLD);
+  unsigned int n_ranks = dealii::Utilities::MPI::n_mpi_processes(MPI_COMM_WORLD);
 
-  // Check that the file is an unstructured grid
-  AssertThrow(reader->IsFileUnstructuredGrid(),
-              dealii::ExcMessage("The vtk file must be an unstructured grid"));
+  // Message tag for MPI communications carrying the serialized VTK data
+  constexpr int message_tag = 9;
 
-  // Check that we only have one cell type
-  auto *output = reader->GetOutput();
-  AssertThrow(
-    output->IsHomogeneous(),
-    dealii::ExcMessage(
-      "The vtk file must have homogeneous cells of type VTK_HEXAHEDRON or VTK_QUAD"));
+  vtkNew<vtkUnstructuredGridReader> reader;
 
-  // Check that the cells are hexahedra or quads
-  if constexpr (dim == 3)
+  // Rank 0 reads the entire file
+  if (my_rank == 0)
     {
-      AssertThrow(output->GetCellType(0) == VTK_HEXAHEDRON,
-                  dealii::ExcMessage(
-                    "For 3D meshes, the cells must be of type VTK_HEXAHEDRON "));
+      reader->SetFileName(this->ic_file.file_name.c_str());
+      reader->ReadAllScalarsOn();
+      reader->ReadAllVectorsOn();
+      reader->ReadAllFieldsOn();
+      reader->Update();
+
+      n_points = reader->GetOutput()->GetNumberOfPoints();
+      n_cells  = reader->GetOutput()->GetNumberOfCells();
     }
-  else if constexpr (dim == 2)
+
+  // Broadcast the number of points and cells to other ranks
+  n_points = dealii::Utilities::MPI::broadcast(MPI_COMM_WORLD, n_points, 0);
+  n_cells  = dealii::Utilities::MPI::broadcast(MPI_COMM_WORLD, n_cells, 0);
+
+#ifdef DEBUG
+  std::cout << "[Rank " << my_rank << "] got n_points=" << n_points
+            << " and n_cells=" << n_cells << std::endl;
+#endif
+
+  if (my_rank == 0)
     {
-      AssertThrow(output->GetCellType(0) == VTK_QUAD,
-                  dealii::ExcMessage(
-                    "For 2D meshes, the cells must be of type VTK_QUAD"));
+      vtkUnstructuredGrid *full_grid = reader->GetOutput();
+
+      std::vector<vtkSmartPointer<vtkIdList>> cells_for_rank(n_ranks);
+      for (auto &cell_list : cells_for_rank)
+        {
+          cell_list = vtkSmartPointer<vtkIdList>::New();
+        }
+
+      // Add a tolerance for points that fall exactly on edges
+      const double pad = Defaults::tolerance<number> * full_grid->GetLength();
+
+      // Track the last cell added to each rank, to prevent adding the same cell twice
+      std::vector<vtkIdType> last_cell_added(n_ranks, -1);
+
+      std::vector<std::pair<dealii::BoundingBox<dim>, unsigned int>> hits;
+      double                                                         bounds[6];
+
+      for (vtkIdType cell_id = 0; cell_id < n_cells; cell_id++)
+        {
+          // VTK bounds are ordered (xmin, xmax, ymin, ymax, zmin, zmax)
+          full_grid->GetCellBounds(cell_id, bounds);
+
+          dealii::Point<dim> lower;
+          dealii::Point<dim> upper;
+          for (unsigned int i = 0; i < dim; i++)
+            {
+              lower[i] = bounds[2 * i] - pad;
+              upper[i] = bounds[(2 * i) + 1] + pad;
+            }
+          const dealii::BoundingBox<dim> cell_box(std::make_pair(lower, upper));
+
+          hits.clear();
+          global_rtree.query(boost::geometry::index::intersects(cell_box),
+                             std::back_inserter(hits));
+
+          for (const auto &[box, rank] : hits)
+            {
+              (void) box;
+              if (last_cell_added[rank] != cell_id)
+                {
+                  cells_for_rank[rank]->InsertNextId(cell_id);
+                  last_cell_added[rank] = cell_id;
+                }
+            }
+        }
+
+      // Build a sub-grid for each rank, serialize it, and send over MPI
+      for (unsigned int rank = 1; rank < n_ranks; rank++)
+        {
+          vtkNew<vtkExtractCells> extractor;
+          extractor->SetInputData(full_grid);
+          extractor->SetCellList(cells_for_rank[rank]);
+          extractor->Update();
+
+          vtkNew<vtkUnstructuredGridWriter> writer;
+          writer->SetInputData(extractor->GetOutput());
+          writer->SetFileTypeToBinary();
+          writer->WriteToOutputStringOn();
+          writer->Write();
+          const std::string buffer = writer->GetOutputStdString();
+
+          // If the subset is larger than ~2GB, can't send over MPI in one go.
+          // TODO (pdstaubl): Implement sending in chunks when each rank holds more than
+          // 2GB
+          AssertThrow(buffer.size() <= static_cast<std::size_t>(INT_MAX),
+                      dealii::ExcMessage("Serialized VTK subset for rnak " +
+                                         std::to_string(rank) +
+                                         " exceeds the 2 GB MPI message limit"));
+
+          const int ierr = MPI_Send(buffer.data(),
+                                    static_cast<int>(buffer.size()),
+                                    MPI_CHAR,
+                                    static_cast<int>(rank),
+                                    message_tag,
+                                    MPI_COMM_WORLD);
+
+          AssertThrowMPI(ierr);
+        }
+
+      // Rank 0 keeps its own subset
+      vtkNew<vtkExtractCells> extractor;
+      extractor->SetInputData(full_grid);
+      extractor->SetCellList(cells_for_rank[0]);
+      extractor->Update();
+
+      data->ShallowCopy(extractor->GetOutput());
     }
   else
     {
-      AssertThrow(false,
-                  dealii::ExcMessage("File read-in is not supported for 1D meshes"));
+      // Other MPI ranks wait to receive their part of the data
+      MPI_Status status;
+      int        ierr = MPI_Probe(0, message_tag, MPI_COMM_WORLD, &status);
+      AssertThrowMPI(ierr);
+
+      int n_bytes = 0;
+      ierr        = MPI_Get_count(&status, MPI_CHAR, &n_bytes);
+      AssertThrowMPI(ierr);
+
+      std::string buffer(static_cast<std::size_t>(n_bytes), '\0');
+      ierr = MPI_Recv(buffer.data(),
+                      n_bytes,
+                      MPI_CHAR,
+                      0,
+                      message_tag,
+                      MPI_COMM_WORLD,
+                      MPI_STATUS_IGNORE);
+      AssertThrowMPI(ierr);
+
+      vtkNew<vtkUnstructuredGridReader> string_reader;
+      string_reader->ReadFromInputStringOn();
+      string_reader->SetInputString(buffer);
+      string_reader->ReadAllScalarsOn();
+      string_reader->ReadAllVectorsOn();
+      string_reader->ReadAllFieldsOn();
+      string_reader->Update();
+
+      data->ShallowCopy(string_reader->GetOutput());
     }
 
-  // Get the number of points and cells. We first fill the variables in the same type as
-  // the VTK return type so we can check for types mismatches with deal.II
-  const vtkIdType n_points_vtk = output->GetNumberOfPoints();
-  const vtkIdType n_cells_vtk  = output->GetNumberOfCells();
+  n_scalars = get_scalars_names().size();
+  n_vectors = get_vectors_names().size();
 
-  // Check that the number of points and cells are not too large
-  AssertThrow(n_points_vtk < std::numeric_limits<dealii::types::global_dof_index>::max(),
-              dealii::ExcMessage(
-                "The number of points being read-in from the vtk file is too large. Try "
-                "recompiling deal.II with 64-bit indices."));
-  AssertThrow(n_cells_vtk < std::numeric_limits<dealii::types::global_dof_index>::max(),
-              dealii::ExcMessage(
-                "The number of cells being read-in from the vtk file is too large. Try "
-                "recompiling deal.II with 64-bit indices."));
+#ifdef DEBUG
+  std::cout << "[Rank " << my_rank << "] has n_scalars=" << n_scalars
+            << " and n_vectors=" << n_vectors << std::endl;
+  std::cout << "[Rank " << my_rank
+            << "] data->GetNumberOfPoints()=" << data->GetNumberOfPoints() << std::endl;
+  std::cout << "[Rank " << my_rank
+            << "] data->GetNumberOfCells()=" << data->GetNumberOfCells() << std::endl;
+#endif
 
-  // Convert the number of points and cells to the dealii type
-  n_points = n_points_vtk;
-  n_cells  = n_cells_vtk;
-
-  // Get the number of scalars and vectors
-  n_scalars = reader->GetNumberOfScalarsInFile();
-  n_vectors = reader->GetNumberOfVectorsInFile();
+  cell_locator->SetDataSet(data);
+  cell_locator->BuildLocator();
 }
 
 template <unsigned int dim, typename number>
 inline vtkUnstructuredGrid *
 ReadUnstructuredVTK<dim, number>::get_output()
 {
-  return reader->GetOutput();
+  return data;
 }
 
 template <unsigned int dim, typename number>
@@ -206,32 +334,57 @@ template <unsigned int dim, typename number>
 inline void
 ReadUnstructuredVTK<dim, number>::print_file()
 {
-  // TODO (landinjm): Should we print only on rank 0?.
-  reader->GetOutput()->PrintSelf(std::cout, vtkIndent());
+  data->PrintSelf(std::cout, vtkIndent());
+}
+
+template <unsigned int dim, typename number>
+inline std::vector<std::string>
+ReadUnstructuredVTK<dim, number>::get_point_data_names(unsigned int n_components)
+{
+  // Point data fields are no longer labeled, since the reader is not stored.
+  // Distinguish the fields by the number of components instead.
+  std::vector<std::string> names;
+  vtkPointData            *point_data = data->GetPointData();
+  for (int i = 0; i < point_data->GetNumberOfArrays(); i++)
+    {
+      vtkDataArray *array = point_data->GetArray(i);
+      if (array != nullptr && array->GetName() != nullptr &&
+          array->GetNumberOfComponents() == n_components)
+        {
+          names.emplace_back(array->GetName());
+        }
+    }
+  return names;
 }
 
 template <unsigned int dim, typename number>
 inline std::vector<std::string>
 ReadUnstructuredVTK<dim, number>::get_scalars_names()
 {
-  std::vector<std::string> scalars_names(n_scalars);
-  for (unsigned int i = 0; i < n_scalars; ++i)
-    {
-      scalars_names[i] = reader->GetScalarsNameInFile(static_cast<int>(i));
-    }
-  return scalars_names;
+  return get_point_data_names(1);
 }
 
 template <unsigned int dim, typename number>
 inline std::vector<std::string>
 ReadUnstructuredVTK<dim, number>::get_vectors_names()
 {
-  std::vector<std::string> vectors_names(n_vectors);
-  for (unsigned int i = 0; i < n_vectors; ++i)
+  return get_point_data_names(3);
+}
+
+template <unsigned int dim, typename number>
+inline std::string
+ReadUnstructuredVTK<dim, number>::point_to_string(const dealii::Point<dim> &point)
+{
+  std::string s;
+  for (unsigned int i = 0; i < dim; i++)
     {
-      vectors_names[i] = reader->GetVectorsNameInFile(static_cast<int>(i));
+      s += std::to_string(point[i]);
+      if (i < dim - 1)
+        {
+          s += ", ";
+        }
     }
-  return vectors_names;
+  return s;
 }
 
 template <unsigned int dim, typename number>
@@ -250,16 +403,9 @@ ReadUnstructuredVTK<dim, number>::get_scalar_value(const dealii::Point<dim> &poi
   // Convert the dealii point to a vector
   std::vector<double> point_vector = dealii_point_to_vector<dim, double>(point);
 
-  // Set the active scalar and update the reader
-  reader->SetScalarsName(scalar_name.c_str());
-  reader->Update();
-
-  // Grab the output and point data
-  vtkUnstructuredGrid *output     = reader->GetOutput();
-  vtkPointData        *point_data = output->GetPointData();
-
   // Find the point id in the vtk file
-  const vtkIdType point_id = output->FindPoint(point_vector.data());
+  vtkPointData   *point_data = data->GetPointData();
+  const vtkIdType point_id   = data->FindPoint(point_vector.data());
 
   // Check that point is inside the grid
   AssertThrow(point_id >= 0, dealii::ExcMessage("No matching point found in VTK grid"));
@@ -267,13 +413,14 @@ ReadUnstructuredVTK<dim, number>::get_scalar_value(const dealii::Point<dim> &poi
   // Check that the point is within some tolerance to know whether we have to interpolate
   // or not
   std::vector<double> point_in_dataset(n_space_coordinates);
-  output->GetPoint(point_id, point_in_dataset.data());
+  data->GetPoint(point_id, point_in_dataset.data());
   bool interpolate = false;
   for (unsigned int i = 0; i < dim; i++)
     {
       if (std::abs(point_in_dataset[i] - point_vector[i]) > Defaults::tolerance<number>)
         {
           interpolate = true;
+          break;
         }
     }
 
@@ -285,17 +432,13 @@ ReadUnstructuredVTK<dim, number>::get_scalar_value(const dealii::Point<dim> &poi
   // Get the value of the scalar at the point
   if (interpolate)
     {
-      vtkNew<vtkCellLocator> cell_locator;
-      cell_locator->SetDataSet(output);
-      cell_locator->BuildLocator();
-
       std::vector<double> pcoords(n_space_coordinates);
       std::vector<double> weights(n_points_per_hex_cell);
 
       int sub_id = 0;
 
-      vtkGenericCell *cell    = vtkGenericCell::New();
-      const vtkIdType cell_id = cell_locator->FindCell(point_vector.data(),
+      vtkNew<vtkGenericCell> cell;
+      const vtkIdType        cell_id = cell_locator->FindCell(point_vector.data(),
                                                        Defaults::tolerance<number>,
                                                        cell,
                                                        sub_id,
@@ -303,10 +446,11 @@ ReadUnstructuredVTK<dim, number>::get_scalar_value(const dealii::Point<dim> &poi
                                                        weights.data());
 
       AssertThrow(cell_id >= 0,
-                  dealii::ExcMessage("Point not inside any cell for interpolation"));
+                      dealii::ExcMessage("Point not inside any cell for interpolation: " +
+                                         point_to_string(point)));
 
       // Interpolate scalar value using weights and nodal values
-      vtkIdList *point_ids          = output->GetCell(cell_id)->GetPointIds();
+      vtkIdList *point_ids          = data->GetCell(cell_id)->GetPointIds();
       number     interpolated_value = 0.0;
       for (vtkIdType id = 0; id < point_ids->GetNumberOfIds(); ++id)
         {
@@ -337,16 +481,9 @@ ReadUnstructuredVTK<dim, number>::get_vector_value(const dealii::Point<dim> &poi
   // Convert the dealii point to a vector
   std::vector<double> point_vector = dealii_point_to_vector<dim, double>(point);
 
-  // Set the active vector and update the reader
-  reader->SetVectorsName(vector_name.c_str());
-  reader->Update();
-
-  // Grab the output and point data
-  vtkUnstructuredGrid *output     = reader->GetOutput();
-  vtkPointData        *point_data = output->GetPointData();
-
   // Find the point id in the vtk file
-  vtkIdType point_id = output->FindPoint(point_vector.data());
+  vtkPointData   *point_data = data->GetPointData();
+  const vtkIdType point_id   = data->FindPoint(point_vector.data());
 
   // Check that point is inside the grid
   AssertThrow(point_id >= 0, dealii::ExcMessage("No matching point found in VTK grid"));
@@ -354,13 +491,14 @@ ReadUnstructuredVTK<dim, number>::get_vector_value(const dealii::Point<dim> &poi
   // Check that the point is within some tolerance to know whether we have to interpolate
   // or not
   std::vector<double> point_in_dataset(n_space_coordinates);
-  output->GetPoint(point_id, point_in_dataset.data());
+  data->GetPoint(point_id, point_in_dataset.data());
   bool interpolate = false;
   for (unsigned int i = 0; i < dim; i++)
     {
       if (std::abs(point_in_dataset[i] - point_vector[i]) > Defaults::tolerance<number>)
         {
           interpolate = true;
+          break;
         }
     }
 
@@ -376,17 +514,13 @@ ReadUnstructuredVTK<dim, number>::get_vector_value(const dealii::Point<dim> &poi
     {
       if (interpolate)
         {
-          vtkNew<vtkCellLocator> cell_locator;
-          cell_locator->SetDataSet(output);
-          cell_locator->BuildLocator();
-
           std::vector<double> pcoords(n_space_coordinates);
           std::vector<double> weights(n_points_per_hex_cell);
 
           int sub_id = 0;
 
-          vtkGenericCell *cell    = vtkGenericCell::New();
-          const vtkIdType cell_id = cell_locator->FindCell(point_vector.data(),
+          vtkNew<vtkGenericCell> cell;
+          const vtkIdType        cell_id = cell_locator->FindCell(point_vector.data(),
                                                            Defaults::tolerance<number>,
                                                            cell,
                                                            sub_id,
@@ -394,10 +528,11 @@ ReadUnstructuredVTK<dim, number>::get_vector_value(const dealii::Point<dim> &poi
                                                            weights.data());
 
           AssertThrow(cell_id >= 0,
-                      dealii::ExcMessage("Point not inside any cell for interpolation"));
+                      dealii::ExcMessage("Point not inside any cell for interpolation: " +
+                                         point_to_string(point)));
 
           // Interpolate scalar value using weights and nodal values
-          vtkIdList *point_ids          = output->GetCell(cell_id)->GetPointIds();
+          vtkIdList *point_ids          = data->GetCell(cell_id)->GetPointIds();
           number     interpolated_value = 0.0;
           for (vtkIdType id = 0; id < point_ids->GetNumberOfIds(); ++id)
             {
