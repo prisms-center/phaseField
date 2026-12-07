@@ -4,7 +4,6 @@
 #pragma once
 
 #include <deal.II/base/point.h>
-#include <deal.II/grid/grid_in.h>
 #include <deal.II/lac/vector.h>
 
 #include <prismspf/field_input/read_field_base.h>
@@ -333,6 +332,7 @@ template <unsigned int dim, typename number>
 inline void
 ReadUnstructuredVTK<dim, number>::print_file()
 {
+  // TODO (landinjm): Should we print only on rank 0?.
   data->PrintSelf(std::cout, vtkIndent());
 }
 
@@ -509,7 +509,7 @@ ReadUnstructuredVTK<dim, number>::get_vector_value(const dealii::Point<dim> &poi
   // Get the value of the vector at the point
   dealii::Vector<number> vector_value(dim);
 
-  for (unsigned int i = 0; i < dim; i++)
+  for (int i = 0; i < dim; i++)
     {
       if (interpolate)
         {
