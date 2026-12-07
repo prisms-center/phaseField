@@ -32,9 +32,10 @@ public:
   /**
    * @brief Constructor
    */
-  ReadBinary(const InitialConditionFile       &_ic_file,
-             const SpatialDiscretization<dim> &_spatial_discretization,
-             const dealii::RTree<std::pair<dealii::BoundingBox<dim>, unsigned int>> &global_rtree);
+  ReadBinary(
+    const InitialConditionFile       &_ic_file,
+    const SpatialDiscretization<dim> &_spatial_discretization,
+    const dealii::RTree<std::pair<dealii::BoundingBox<dim>, unsigned int>> &global_rtree);
 
   /**
    * @brief Print the binary file to text for debugging

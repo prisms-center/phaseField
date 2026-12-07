@@ -10,7 +10,6 @@
 #include <prismspf/field_input/read_field_base.h>
 
 #include <string>
-
 #include <vtkCellLocator.h>
 #include <vtkDataArray.h>
 #include <vtkExtractCells.h>
@@ -446,8 +445,8 @@ ReadUnstructuredVTK<dim, number>::get_scalar_value(const dealii::Point<dim> &poi
                                                        weights.data());
 
       AssertThrow(cell_id >= 0,
-                      dealii::ExcMessage("Point not inside any cell for interpolation: " +
-                                         point_to_string(point)));
+                  dealii::ExcMessage("Point not inside any cell for interpolation: " +
+                                     point_to_string(point)));
 
       // Interpolate scalar value using weights and nodal values
       vtkIdList *point_ids          = data->GetCell(cell_id)->GetPointIds();

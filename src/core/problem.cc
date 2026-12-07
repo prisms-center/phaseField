@@ -109,10 +109,10 @@ namespace
     return std::any_of(solve_blocks.begin(),
                        solve_blocks.end(),
                        [](const SolveBlock &solve_block)
-                         {
-                           return solve_block.linear_solver_parameters.preconditioner ==
-                                  GMG;
-                         });
+                       {
+                         return solve_block.linear_solver_parameters.preconditioner ==
+                                GMG;
+                       });
   }
 
   template <unsigned int dim, unsigned int degree, typename number>
@@ -407,15 +407,17 @@ Problem<dim, degree, number>::read_all_ic_files()
               Types::Index global_index =
                 field_indices.at(ic_file.simulation_variable_names[i]);
 
-              solve_context.get_solution_indexer().get_solution_vector(global_index).zero_out_ghost_values();
+              solve_context.get_solution_indexer()
+                .get_solution_vector(global_index)
+                .zero_out_ghost_values();
               dealii::VectorTools::interpolate(
-                  SystemWide<dim, degree>::mapping,
-                  solve_context.get_dof_manager().get_field_dof_handler(global_index),
-                  ReadInitialCondition<dim, number>(
-                    ic_file.file_variable_names[i],
-                    solve_context.get_field_attributes()[global_index].field_type,
-                    reader),
-                  solve_context.get_solution_indexer().get_solution_vector(global_index));
+                SystemWide<dim, degree>::mapping,
+                solve_context.get_dof_manager().get_field_dof_handler(global_index),
+                ReadInitialCondition<dim, number>(
+                  ic_file.file_variable_names[i],
+                  solve_context.get_field_attributes()[global_index].field_type,
+                  reader),
+                solve_context.get_solution_indexer().get_solution_vector(global_index));
             }
         }
     }
