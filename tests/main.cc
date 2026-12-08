@@ -4,6 +4,7 @@
 
 #include <catch2/catch_session.hpp>
 #include <cstdlib>
+#include <iostream>
 #include <mpi.h>
 #include <string>
 
