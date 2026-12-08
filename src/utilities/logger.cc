@@ -22,6 +22,11 @@ PRISMS_PF_BEGIN_NAMESPACE
 void
 FanoutStreamBuf::add_stream(std::ostream &out)
 {
+  if (is_quiet_mode())
+    {
+      return;
+    }
+
   buffers.push_back(out.rdbuf());
 }
 
@@ -268,7 +273,7 @@ Logger::IndentScope::~IndentScope()
 
 Logger::Logger()
 {
-  // NOTE: We must check that the terminal supports color codes before printing with
+  // TODO: We must check that the terminal supports color codes before printing with
   // them to cout
   cout << LogFormatter::title() << LogFormatter::subtitle() << std::flush;
 }

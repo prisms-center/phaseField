@@ -18,8 +18,7 @@ PRISMS_PF_BEGIN_NAMESPACE
 
 MPIInitFinalize::MPIInitFinalize(int                          &argc,
                                  char                       **&argv,
-                                 [[maybe_unused]] unsigned int _max_n_threads,
-                                 bool                          quiet)
+                                 [[maybe_unused]] unsigned int _max_n_threads)
   : dealii::Utilities::MPI::MPI_InitFinalize(argc,
                                              argv,
                                              _max_n_threads == 0 ? max_n_threads
@@ -28,10 +27,7 @@ MPIInitFinalize::MPIInitFinalize(int                          &argc,
 {
   // Set log file
   // TODO: Move this so it's user specified
-  if (!quiet)
-    {
-      Logger::set_file("simulation.log");
-    }
+  Logger::set_file("simulation.log");
 
   // Restrict deal.II console printing
   dealii::deallog.depth_console(0);

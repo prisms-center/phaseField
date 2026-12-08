@@ -104,10 +104,10 @@ namespace
     return std::any_of(solve_blocks.begin(),
                        solve_blocks.end(),
                        [](const SolveBlock &solve_block)
-                       {
-                         return solve_block.linear_solver_parameters.preconditioner ==
-                                GMG;
-                       });
+                         {
+                           return solve_block.linear_solver_parameters.preconditioner ==
+                                  GMG;
+                         });
   }
 
   template <unsigned int dim, unsigned int degree, typename number>
@@ -571,6 +571,13 @@ Problem<dim, degree, number>::solve_increment(SimulationTimer &sim_timer)
 template <unsigned int dim, unsigned int degree, typename number>
 const SolveContext<dim, degree, number> &
 Problem<dim, degree, number>::get_solve_context() const
+{
+  return solve_context;
+}
+
+template <unsigned int dim, unsigned int degree, typename number>
+SolveContext<dim, degree, number> &
+Problem<dim, degree, number>::get_solve_context()
 {
   return solve_context;
 }

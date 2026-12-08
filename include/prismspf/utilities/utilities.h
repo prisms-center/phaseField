@@ -40,10 +40,14 @@ PRISMS_PF_BEGIN_NAMESPACE
 class MPIInitFinalize : public dealii::Utilities::MPI::MPI_InitFinalize
 {
 public:
-  MPIInitFinalize(int         &argc,
-                  char      **&argv,
-                  unsigned int _max_n_threads = 0,
-                  bool         quiet          = false);
+  /**
+   * @param _max_n_threads The max number of threads to use alongside MPI. For example, if
+   * your cpu has 128 cores and you specify 64 MPI processes, each process can use 2
+   * threads. The total number of cores must be divisible by the number of MPI processes
+   * and the number of threads per process. Leaving the value at 0 will attempt to use as
+   * many threads as possible.
+   */
+  MPIInitFinalize(int &argc, char **&argv, unsigned int _max_n_threads = 0);
 
   ~MPIInitFinalize();
 

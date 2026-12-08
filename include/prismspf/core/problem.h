@@ -63,6 +63,12 @@ public:
   const SolveContext<dim, degree, number> &
   get_solve_context() const;
 
+  /**
+   * @brief Get the solve context object.
+   */
+  SolveContext<dim, degree, number> &
+  get_solve_context();
+
 private:
   /**
    * @brief Field attributes.
