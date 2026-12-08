@@ -8,6 +8,7 @@
 
 #include <algorithm>
 #include <catch2/catch_test_macros.hpp>
+#include <cfloat>
 #include <cmath>
 #include <cstdlib>
 #include <filesystem>
@@ -240,7 +241,7 @@ write_reference(const SolutionDump &dump, unsigned int increment)
              << (end - begin) << '\n';
       for (unsigned int entry = begin; entry < end; ++entry)
         {
-          output << dump.values[entry] << '\n';
+          output << dump.values[entry] << ' ';
         }
     }
 }
@@ -281,7 +282,13 @@ read_reference(const std::string &path)
             }
           continue;
         }
-      dump.values.push_back(std::stod(line));
+
+      std::istringstream iss(line);
+      double             value = -DBL_MAX;
+      while (iss >> value)
+        {
+          dump.values.push_back(value);
+        }
     }
   dump.field_offsets.push_back((unsigned int) dump.values.size());
 

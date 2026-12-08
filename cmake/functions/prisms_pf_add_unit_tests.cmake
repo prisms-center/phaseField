@@ -69,6 +69,8 @@ function(add_unit_tests MODULE)
       ${_test_name}
       TEST_PREFIX "${MODULE}::"
       TEST_SUFFIX " - ${_ARG_PROCESSORS} proc"
+      PROPERTIES
+        LABELS "${_ARG_PROCESSORS}proc"
     )
   endforeach()
 endfunction()
