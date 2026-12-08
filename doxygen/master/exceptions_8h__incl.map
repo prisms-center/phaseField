@@ -1,16 +1,18 @@
 <map id="/__w/phaseField/phaseField/include/prismspf/core/exceptions.h" name="/__w/phaseField/phaseField/include/prismspf/core/exceptions.h">
-<area shape="rect" id="Node000001" title=" " alt="" coords="227,5,479,50"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="328,5,580,50"/>
 <area shape="rect" id="Node000002" title=" " alt="" coords="5,98,189,126"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="286,53,153,95,151,90,284,48"/>
-<area shape="rect" id="Node000003" href="$types_8h.html" title=" " alt="" coords="213,98,376,126"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="340,52,315,87,311,83,335,49"/>
-<area shape="rect" id="Node000005" title=" " alt="" coords="346,182,480,210"/>
-<area shape="poly" id="edge6_Node000001_Node000005" title=" " alt="" coords="368,49,390,97,410,167,405,168,385,99,363,51"/>
-<area shape="rect" id="Node000007" title=" " alt="" coords="450,98,536,126"/>
-<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="391,48,459,88,457,92,389,53"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="96,174,240,218"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="275,129,215,167,212,163,273,124"/>
-<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="315,124,383,171,380,175,312,128"/>
-<area shape="rect" id="Node000006" title=" " alt="" coords="264,182,322,210"/>
-<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="297,126,296,167,291,167,291,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="360,53,170,97,169,91,359,48"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="212,98,350,126"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="409,53,324,93,322,89,407,48"/>
+<area shape="rect" id="Node000004" href="$types_8h.html" title=" " alt="" coords="373,98,536,126"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="457,50,457,82,452,82,452,50"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="506,182,640,210"/>
+<area shape="poly" id="edge7_Node000001_Node000006" title=" " alt="" coords="496,48,525,69,550,97,566,131,573,166,568,167,561,133,545,99,521,73,493,53"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="610,98,696,126"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="508,48,608,89,606,94,506,53"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="256,174,400,218"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="435,129,375,167,372,163,433,124"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="475,124,543,171,540,175,472,128"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="424,182,482,210"/>
+<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="457,126,456,167,451,167,451,126"/>
 </map>
