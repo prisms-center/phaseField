@@ -6,6 +6,7 @@
 
 #include <prismspf/config.h>
 
+#include <cstdlib>
 #include <fstream>
 #include <ios>
 #include <iostream>
@@ -19,6 +20,19 @@
 #include <vector>
 
 PRISMS_PF_BEGIN_NAMESPACE
+
+/**
+ * @brief Whether quiet mode is on.
+ *
+ * Set the environment variables PRISMS_PF_QUIET_MODE=ON to suppress outputs to std::cout
+ * and log files.
+ */
+static bool
+is_quiet_mode()
+{
+  const char *env = std::getenv("PRISMS_PF_QUIET_MODE");
+  return env != nullptr && std::string(env) == "ON";
+}
 
 /**
  * Fanout stream buffer

@@ -38,7 +38,7 @@ public:
           PDEOperatorBase<dim, degree, number> &_pde_operator);
 
   /**
-   * @brief Main time-stepping loop that calls solve_increment, reinit_system,
+   * @brief Main time-stepping loop that calls solve_increment, init_system,
    * output_results, etc...
    */
   void
@@ -62,6 +62,12 @@ public:
    */
   const SolveContext<dim, degree, number> &
   get_solve_context() const;
+
+  /**
+   * @brief Get the solve context object.
+   */
+  SolveContext<dim, degree, number> &
+  get_solve_context();
 
 private:
   /**

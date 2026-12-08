@@ -20,6 +20,7 @@
 
 #include <prismspf/config.h>
 
+#include <initializer_list>
 #include <string>
 #include <string_view>
 #include <unordered_map>
@@ -39,6 +40,13 @@ PRISMS_PF_BEGIN_NAMESPACE
 class MPIInitFinalize : public dealii::Utilities::MPI::MPI_InitFinalize
 {
 public:
+  /**
+   * @param _max_n_threads The max number of threads to use alongside MPI. For example, if
+   * your cpu has 128 cores and you specify 64 MPI processes, each process can use 2
+   * threads. The total number of cores must be divisible by the number of MPI processes
+   * and the number of threads per process. Leaving the value at 0 will attempt to use as
+   * many threads as possible.
+   */
   MPIInitFinalize(int &argc, char **&argv, unsigned int _max_n_threads = 0);
 
   ~MPIInitFinalize();
@@ -74,6 +82,27 @@ set_zero_entries_to_one(dealii_vector &vec)
           vec[index] = 1.0;
         }
     }
+}
+
+/**
+ * @brief Helper function for use of deal.II 1-rank tensor with initializer that does not
+ * match the size.
+ *
+ * @note If dim < num of entries, they will be ignored.
+ */
+template <int dim, typename RealType>
+DEAL_II_ALWAYS_INLINE inline dealii::Tensor<1, dim, RealType>
+make_tensor(std::initializer_list<RealType> values)
+{
+  dealii::Tensor<1, dim, RealType> tensor;
+
+  auto iterator = values.begin();
+  for (unsigned int i = 0; i < dim && iterator != values.end(); ++i, ++iterator)
+    {
+      tensor[i] = *iterator;
+    }
+
+  return tensor;
 }
 
 /**

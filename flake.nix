@@ -66,6 +66,12 @@
             alias prisms_prm_format="./contrib/utilities/prm_format.sh"
             alias prisms_copyright="./contrib/utilities/update_copyright.sh"
 
+            prisms_write_test() {
+              export PRISMS_PF_WRITE_REGRESSION_REFS=ON
+              cmake --workflow --preset test
+              unset PRISMS_PF_WRITE_REGRESSION_REFS
+            }
+
             prisms_serve_docs() {
               local docs_dir="build/docs/doc/$(git branch --show-current)"
 
@@ -85,6 +91,7 @@
               echo "Available development commands:"
               echo "  prisms_build        Build debug and release configurations"
               echo "  prisms_test         Build and run the tests"
+              echo "  prisms_write_test   Build, run, and write new regression test references"
               echo "  prisms_docs         Build the docs"
               echo "  prisms_serve_docs   Serve docs at localhost:8000"
               echo "  prisms_prm_format   Format .prm files"

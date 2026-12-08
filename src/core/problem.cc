@@ -575,6 +575,13 @@ Problem<dim, degree, number>::get_solve_context() const
   return solve_context;
 }
 
+template <unsigned int dim, unsigned int degree, typename number>
+SolveContext<dim, degree, number> &
+Problem<dim, degree, number>::get_solve_context()
+{
+  return solve_context;
+}
+
 #include "core/problem.inst"
 
 PRISMS_PF_END_NAMESPACE

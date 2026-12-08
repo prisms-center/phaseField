@@ -73,7 +73,7 @@ public:
   get_block_index(unsigned int global_index) const;
 
   /**
-   * @brief Get the block index of a field within its solve group
+   * @brief Get the full set of block indices.
    */
   [[nodiscard]] std::vector<unsigned int>
   get_block_indices() const;
