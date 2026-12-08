@@ -184,6 +184,12 @@ Static Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">_max_n_threads</td><td>The max number of threads to use alongside MPI. For example, if your cpu has 128 cores and you specify 64 MPI processes, each process can use 2 threads. The total number of cores must be divisible by the number of MPI processes and the number of threads per process. Leaving the value at 0 will attempt to use as many threads as possible. </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>

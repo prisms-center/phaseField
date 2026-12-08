@@ -102,11 +102,11 @@ var NAVTREEINDEX =
 "\ref allen_cahn_explicit",
 "classGroupSolutionHandler.html#aa4ceb6aae94d3dc3fcfc2d4cd7ade7bc",
 "classNucleationManager.html#a4cf6ea096ed7b1291bc2928cd0904bca",
-"classTerminalColor.html#a1c74b98b52e0019e9e1a9ef6a1f1eca9",
-"functions_g.html",
-"solve__block_8h.html#a9ad39c03995e9a9abf3766c96d65cc5daa2658079745aba85e114e0e02f5106ad",
-"structNucleus.html#a9896d837664d2ab8dc582fddb0a1bdc6",
-"utilities_8h.html#a39cdcaf23e65767c70faa45302ccf6e3"
+"classTerminalColor.html#a174f58b4601e21d20a81f644de31b737",
+"functions_func_~.html",
+"solve__block_8h.html#a9ad39c03995e9a9abf3766c96d65cc5da35c33effed98e564ad1bd10ef61d302c",
+"structNucleus.html#a6dbc12c4cf9051bde83641865311cbf3",
+"utilities_8h.html#a29308e85d46b19122900b96a31310a27"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

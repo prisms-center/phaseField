@@ -122,13 +122,15 @@ $(function(){initNavTree('logger_8h.html',''); initResizable(true); });
 
 <div class="header">
   <div class="summary">
-<a href="#nested-classes">Classes</a>  </div>
+<a href="#nested-classes">Classes</a> &#124;
+<a href="#func-members">Functions</a>  </div>
   <div class="headertitle"><div class="title">logger.h File Reference</div></div>
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><code>#include &lt;deal.II/base/mpi.h&gt;</code><br />
 <code>#include &lt;<a class="el" href="terminal_8h_source.html">prismspf/utilities/terminal.h</a>&gt;</code><br />
 <code>#include &lt;prismspf/config.h&gt;</code><br />
+<code>#include &lt;cstdlib&gt;</code><br />
 <code>#include &lt;fstream&gt;</code><br />
 <code>#include &lt;ios&gt;</code><br />
 <code>#include &lt;iostream&gt;</code><br />
@@ -143,7 +145,7 @@ $(function(){initNavTree('logger_8h.html',''); initResizable(true); });
 </div><div class="textblock"><div class="dynheader">
 Include dependency graph for logger.h:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="logger_8h__incl.svg" width="1483" height="242"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="logger_8h__incl.svg" width="1464" height="242"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 </div><div class="textblock"><div class="dynheader">
 This graph shows which files directly or indirectly include this file:</div>
@@ -175,7 +177,42 @@ Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLogger_1_1IndentScope.html">Logger::IndentScope</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Scope indents.  <a href="classLogger_1_1IndentScope.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
+Functions</h2></td></tr>
+<tr class="memitem:afb17f8b4f1da49367d972096412da041" id="r_afb17f8b4f1da49367d972096412da041"><td class="memItemLeft" align="right" valign="top">static PRISMS_PF_BEGIN_NAMESPACE bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afb17f8b4f1da49367d972096412da041">is_quiet_mode</a> ()</td></tr>
+<tr class="memdesc:afb17f8b4f1da49367d972096412da041"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether quiet mode is on.  <br /></td></tr>
+<tr class="separator:afb17f8b4f1da49367d972096412da041"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
+<h2 class="groupheader">Function Documentation</h2>
+<a id="afb17f8b4f1da49367d972096412da041" name="afb17f8b4f1da49367d972096412da041"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afb17f8b4f1da49367d972096412da041">&#9670;&#160;</a></span>is_quiet_mode()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static PRISMS_PF_BEGIN_NAMESPACE bool is_quiet_mode </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Whether quiet mode is on. </p>
+<p>Set the environment variables PRISMS_PF_QUIET_MODE=ON to suppress outputs to std::cout and log files. </p>
+
+</div>
+</div>
 </div><!-- contents -->
 </div><!-- doc-content -->
 <!-- start footer part -->

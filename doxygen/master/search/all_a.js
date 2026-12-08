@@ -74,7 +74,8 @@ var searchData=
   ['is_5factive_71',['is_active',['../classFanoutStreamBuf.html#a4c82e9b194704b53f290249b73d861e5',1,'FanoutStreamBuf::is_active()'],['../classFanoutOStream.html#a293aa25ebf3c2854fc894d579a9ac323',1,'FanoutOStream::is_active()'],['../classLogStream.html#a946c2b1f28fed104c697f798c6203104',1,'LogStream::is_active()']]],
   ['is_5ffirst_5fsolve_72',['is_first_solve',['../classSolverBase.html#a137d6dbcd9994331988061cf5e022337',1,'SolverBase']]],
   ['is_5fnucleation_5frate_5fvariable_73',['is_nucleation_rate_variable',['../structFieldAttributes.html#a75b369ecdb02aec7ef8ebcd61aa8f037',1,'FieldAttributes']]],
-  ['is_5fsupported_74',['is_supported',['../classTerminalColor.html#af3188275fba832421adc9ed88dab517c',1,'TerminalColor']]],
-  ['isotropic_75',['Isotropic',['../type__enums_8h.html#afb65dffc43b1f0e550ca9370a7631284a986e31cfc4be5610bf8955fda1928b13',1,'type_enums.h']]],
-  ['italic_76',['ITALIC',['../classTerminalColor.html#a6895859fc5a0c7f934b5b7f4d33388e5',1,'TerminalColor']]]
+  ['is_5fquiet_5fmode_74',['is_quiet_mode',['../logger_8h.html#afb17f8b4f1da49367d972096412da041',1,'logger.h']]],
+  ['is_5fsupported_75',['is_supported',['../classTerminalColor.html#af3188275fba832421adc9ed88dab517c',1,'TerminalColor']]],
+  ['isotropic_76',['Isotropic',['../type__enums_8h.html#afb65dffc43b1f0e550ca9370a7631284a986e31cfc4be5610bf8955fda1928b13',1,'type_enums.h']]],
+  ['italic_77',['ITALIC',['../classTerminalColor.html#a6895859fc5a0c7f934b5b7f4d33388e5',1,'TerminalColor']]]
 ];
