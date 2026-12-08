@@ -3,6 +3,8 @@
 
 #pragma once
 
+#include <boost/geometry.hpp>
+
 #include <deal.II/base/point.h>
 #include <deal.II/lac/vector.h>
 
@@ -165,10 +167,34 @@ ReadUnstructuredVTK<dim, number>::ReadUnstructuredVTK(
   n_points = dealii::Utilities::MPI::broadcast(MPI_COMM_WORLD, n_points, 0);
   n_cells  = dealii::Utilities::MPI::broadcast(MPI_COMM_WORLD, n_cells, 0);
 
+  AssertThrow(n_points > 0 && n_cells > 0,
+              dealii::ExcMessage("Failed to read "
+                                 + this->ic_file.file_name
+                                 + ", or the file contained no points or cells"));
+
 #ifdef DEBUG
   std::cout << "[Rank " << my_rank << "] got n_points=" << n_points
             << " and n_cells=" << n_cells << std::endl;
 #endif
+
+  // Ensure that the simulation domain is encapsulated by the input mesh
+  std::vector<double> vtk_bounds(6, 0.0);
+  if (my_rank == 0)
+    {
+      reader->GetOutput()->GetBounds(vtk_bounds.data());
+    }
+  vtk_bounds = dealii::Utilities::MPI::broadcast(MPI_COMM_WORLD, vtk_bounds, 0);
+
+  dealii::BoundingBox<dim> simulation_bounds;
+  boost::geometry::convert(global_rtree.bounds(), simulation_bounds);
+
+  for (std::size_t i = 0; i < dim; i++)
+    {
+      AssertThrow(vtk_bounds[2 * i] <= simulation_bounds.lower_bound(i) &&
+                    vtk_bounds[(2 * i) + 1] >= simulation_bounds.upper_bound(i),
+                  dealii::ExcMessage(
+                    "The simulation domain is larger than the input VTK mesh."));
+    }
 
   if (my_rank == 0)
     {
@@ -535,11 +561,10 @@ ReadUnstructuredVTK<dim, number>::get_vector_value(const dealii::Point<dim> &poi
           number     interpolated_value = 0.0;
           for (vtkIdType id = 0; id < point_ids->GetNumberOfIds(); ++id)
             {
-              Assert(id < data_array->GetNumberOfComponents(),
+              Assert(i < data_array->GetNumberOfComponents(),
                      dealii::ExcMessage("Index out of bounds for data array components"));
               const vtkIdType pt_id = point_ids->GetId(id);
-              interpolated_value +=
-                weights[id] * data_array->GetComponent(pt_id, static_cast<int>(id));
+              interpolated_value += weights[id] * data_array->GetComponent(pt_id, i);
             }
 
           vector_value[i] = interpolated_value;
