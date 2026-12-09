@@ -3,10 +3,10 @@
 
 #pragma once
 
-#include <boost/geometry.hpp>
-
 #include <deal.II/base/point.h>
 #include <deal.II/lac/vector.h>
+
+#include <boost/geometry.hpp>
 
 #include <prismspf/field_input/read_field_base.h>
 
@@ -168,9 +168,8 @@ ReadUnstructuredVTK<dim, number>::ReadUnstructuredVTK(
   n_cells  = dealii::Utilities::MPI::broadcast(MPI_COMM_WORLD, n_cells, 0);
 
   AssertThrow(n_points > 0 && n_cells > 0,
-              dealii::ExcMessage("Failed to read "
-                                 + this->ic_file.file_name
-                                 + ", or the file contained no points or cells"));
+              dealii::ExcMessage("Failed to read " + this->ic_file.file_name +
+                                 ", or the file contained no points or cells"));
 
 #ifdef DEBUG
   std::cout << "[Rank " << my_rank << "] got n_points=" << n_points
