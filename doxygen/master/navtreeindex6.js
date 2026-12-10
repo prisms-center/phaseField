@@ -1,5 +1,9 @@
 var NAVTREEINDEX6 =
 {
+"structNucleus.html":[8,0,46],
+"structNucleus.html#a1b9fae313a09af3adc612a5d1dc5c1e9":[8,0,46,4],
+"structNucleus.html#a567edb715eee48cd250f9eece9a8008b":[8,0,46,3],
+"structNucleus.html#a65645a28ec2c1d62dbae42e288c1cf6b":[8,0,46,2],
 "structNucleus.html#a6dbc12c4cf9051bde83641865311cbf3":[8,0,46,1],
 "structNucleus.html#a82163cca7ad486f8580beab89a3089e0":[8,0,46,0],
 "structNucleus.html#a9896d837664d2ab8dc582fddb0a1bdc6":[8,0,46,5],
@@ -245,9 +249,5 @@ var NAVTREEINDEX6 =
 "user__constants_8h.html":[9,0,1,0,5,9],
 "user__constants_8h_source.html":[9,0,1,0,5,9],
 "user__input__parameters_8cc.html":[9,0,2,4,8],
-"user__input__parameters_8h.html":[9,0,1,0,5,10],
-"user__input__parameters_8h_source.html":[9,0,1,0,5,10],
-"utilities_8cc.html":[9,0,2,5,3],
-"utilities_8h.html":[9,0,1,0,6,7],
-"utilities_8h.html#a1d764c5ace94fd9ba37dd9fdb6d36625":[9,0,1,0,6,7,5]
+"user__input__parameters_8h.html":[9,0,1,0,5,10]
 };

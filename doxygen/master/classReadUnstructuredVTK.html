@@ -123,6 +123,7 @@ $(function(){initNavTree('classReadUnstructuredVTK.html',''); initResizable(true
 <div class="header">
   <div class="summary">
 <a href="#pub-methods">Public Member Functions</a> &#124;
+<a href="#pri-methods">Private Member Functions</a> &#124;
 <a href="#pri-attribs">Private Attributes</a> &#124;
 <a href="classReadUnstructuredVTK-members.html">List of all members</a>  </div>
   <div class="headertitle"><div class="title">ReadUnstructuredVTK&lt; dim, number &gt; Class Template Reference</div></div>
@@ -143,17 +144,17 @@ Collaboration diagram for ReadUnstructuredVTK&lt; dim, number &gt;:</div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:a5f7267cc7b3ddecbb5843b5d2e84af0b" id="r_a5f7267cc7b3ddecbb5843b5d2e84af0b"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5f7267cc7b3ddecbb5843b5d2e84af0b">ReadUnstructuredVTK</a> (const <a class="el" href="structInitialConditionFile.html">InitialConditionFile</a> &amp;_ic_file, const <a class="el" href="structSpatialDiscretization.html">SpatialDiscretization</a>&lt; dim &gt; &amp;_spatial_discretization)</td></tr>
-<tr class="memdesc:a5f7267cc7b3ddecbb5843b5d2e84af0b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor.  <br /></td></tr>
-<tr class="separator:a5f7267cc7b3ddecbb5843b5d2e84af0b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afebcfe40c817e143754874a50aff9790" id="r_afebcfe40c817e143754874a50aff9790"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afebcfe40c817e143754874a50aff9790">ReadUnstructuredVTK</a> (const <a class="el" href="structInitialConditionFile.html">InitialConditionFile</a> &amp;_ic_file, const <a class="el" href="structSpatialDiscretization.html">SpatialDiscretization</a>&lt; dim &gt; &amp;_spatial_discretization, const dealii::RTree&lt; std::pair&lt; dealii::BoundingBox&lt; dim &gt;, unsigned int &gt; &gt; &amp;global_rtree)</td></tr>
+<tr class="memdesc:afebcfe40c817e143754874a50aff9790"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor.  <br /></td></tr>
+<tr class="separator:afebcfe40c817e143754874a50aff9790"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6cdaaa5d7880f6e1182627a0932849c8" id="r_a6cdaaa5d7880f6e1182627a0932849c8"><td class="memItemLeft" align="right" valign="top">vtkUnstructuredGrid *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6cdaaa5d7880f6e1182627a0932849c8">get_output</a> ()</td></tr>
-<tr class="memdesc:a6cdaaa5d7880f6e1182627a0932849c8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the vtk output.  <br /></td></tr>
+<tr class="memdesc:a6cdaaa5d7880f6e1182627a0932849c8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the vtk output (this rank's portion only)  <br /></td></tr>
 <tr class="separator:a6cdaaa5d7880f6e1182627a0932849c8"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a025261ecdaccf28fc4835529c69e3ed2" id="r_a025261ecdaccf28fc4835529c69e3ed2"><td class="memItemLeft" align="right" valign="top">dealii::types::global_dof_index&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a025261ecdaccf28fc4835529c69e3ed2">get_n_points</a> () const</td></tr>
-<tr class="memdesc:a025261ecdaccf28fc4835529c69e3ed2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the number of points.  <br /></td></tr>
+<tr class="memdesc:a025261ecdaccf28fc4835529c69e3ed2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the number of points in the entire input file.  <br /></td></tr>
 <tr class="separator:a025261ecdaccf28fc4835529c69e3ed2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6fcebfe92631edeaa378e9650186f4ee" id="r_a6fcebfe92631edeaa378e9650186f4ee"><td class="memItemLeft" align="right" valign="top">dealii::types::global_dof_index&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6fcebfe92631edeaa378e9650186f4ee">get_n_cells</a> () const</td></tr>
-<tr class="memdesc:a6fcebfe92631edeaa378e9650186f4ee"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the number of cells.  <br /></td></tr>
+<tr class="memdesc:a6fcebfe92631edeaa378e9650186f4ee"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the number of cells in the entire input file.  <br /></td></tr>
 <tr class="separator:a6fcebfe92631edeaa378e9650186f4ee"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aaa708de479767511c6f86fbb2a75c040" id="r_aaa708de479767511c6f86fbb2a75c040"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aaa708de479767511c6f86fbb2a75c040">print_file</a> () override</td></tr>
 <tr class="memdesc:aaa708de479767511c6f86fbb2a75c040"><td class="mdescLeft">&#160;</td><td class="mdescRight">Print the vtk file for debugging.  <br /></td></tr>
@@ -190,16 +191,26 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a6b2cefb8fbc07ce7a1869ccd0284809c inherit pub_methods_classReadFieldBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Move assignment.  <br /></td></tr>
 <tr class="separator:a6b2cefb8fbc07ce7a1869ccd0284809c inherit pub_methods_classReadFieldBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-methods" name="pri-methods"></a>
+Private Member Functions</h2></td></tr>
+<tr class="memitem:a635904e493ed1ddf13324576db8ae971" id="r_a635904e493ed1ddf13324576db8ae971"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::string &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a635904e493ed1ddf13324576db8ae971">get_point_data_names</a> (unsigned int n_components)</td></tr>
+<tr class="separator:a635904e493ed1ddf13324576db8ae971"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6b8af8420016871e95b35dbd1e5e77ee" id="r_a6b8af8420016871e95b35dbd1e5e77ee"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6b8af8420016871e95b35dbd1e5e77ee">point_to_string</a> (const dealii::Point&lt; dim &gt; &amp;point)</td></tr>
+<tr class="separator:a6b8af8420016871e95b35dbd1e5e77ee"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
 Private Attributes</h2></td></tr>
-<tr class="memitem:aae197959e5362d5bf2b2faeb18600b08" id="r_aae197959e5362d5bf2b2faeb18600b08"><td class="memItemLeft" align="right" valign="top">vtkNew&lt; vtkUnstructuredGridReader &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aae197959e5362d5bf2b2faeb18600b08">reader</a></td></tr>
-<tr class="memdesc:aae197959e5362d5bf2b2faeb18600b08"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reader for the vtk file.  <br /></td></tr>
-<tr class="separator:aae197959e5362d5bf2b2faeb18600b08"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abfb8165c60ad398097e999f24dcd5480" id="r_abfb8165c60ad398097e999f24dcd5480"><td class="memItemLeft" align="right" valign="top">vtkNew&lt; vtkUnstructuredGrid &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abfb8165c60ad398097e999f24dcd5480">data</a></td></tr>
+<tr class="memdesc:abfb8165c60ad398097e999f24dcd5480"><td class="mdescLeft">&#160;</td><td class="mdescRight">Contains this rank's portion of the mesh and point data.  <br /></td></tr>
+<tr class="separator:abfb8165c60ad398097e999f24dcd5480"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1c9dcbb2f852876cec5d1045b337efc1" id="r_a1c9dcbb2f852876cec5d1045b337efc1"><td class="memItemLeft" align="right" valign="top">vtkNew&lt; vtkCellLocator &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1c9dcbb2f852876cec5d1045b337efc1">cell_locator</a></td></tr>
+<tr class="memdesc:a1c9dcbb2f852876cec5d1045b337efc1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Locator for interpolation.  <br /></td></tr>
+<tr class="separator:a1c9dcbb2f852876cec5d1045b337efc1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a659409fc81679d227beb68c2b8d70f17" id="r_a659409fc81679d227beb68c2b8d70f17"><td class="memItemLeft" align="right" valign="top">dealii::types::global_dof_index&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a659409fc81679d227beb68c2b8d70f17">n_points</a></td></tr>
-<tr class="memdesc:a659409fc81679d227beb68c2b8d70f17"><td class="mdescLeft">&#160;</td><td class="mdescRight">Number of points.  <br /></td></tr>
+<tr class="memdesc:a659409fc81679d227beb68c2b8d70f17"><td class="mdescLeft">&#160;</td><td class="mdescRight">Number of points (total, in the entire input file)  <br /></td></tr>
 <tr class="separator:a659409fc81679d227beb68c2b8d70f17"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7d5fdfbd5d037e0d5e42eee998c73e30" id="r_a7d5fdfbd5d037e0d5e42eee998c73e30"><td class="memItemLeft" align="right" valign="top">dealii::types::global_dof_index&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7d5fdfbd5d037e0d5e42eee998c73e30">n_cells</a></td></tr>
-<tr class="memdesc:a7d5fdfbd5d037e0d5e42eee998c73e30"><td class="mdescLeft">&#160;</td><td class="mdescRight">Number of cells.  <br /></td></tr>
+<tr class="memdesc:a7d5fdfbd5d037e0d5e42eee998c73e30"><td class="mdescLeft">&#160;</td><td class="mdescRight">Number of cells (total, in the entire input file)  <br /></td></tr>
 <tr class="separator:a7d5fdfbd5d037e0d5e42eee998c73e30"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a05c3eca371f68c90d5edbcf85053ec0c" id="r_a05c3eca371f68c90d5edbcf85053ec0c"><td class="memItemLeft" align="right" valign="top">unsigned int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a05c3eca371f68c90d5edbcf85053ec0c">n_scalars</a></td></tr>
 <tr class="memdesc:a05c3eca371f68c90d5edbcf85053ec0c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Number of scalars in file.  <br /></td></tr>
@@ -225,8 +236,8 @@ Additional Inherited Members</h2></td></tr>
 <tr class="separator:a43841d5a7c93676c7e6076cd19b0c904 inherit pro_attribs_classReadFieldBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
-<a id="a5f7267cc7b3ddecbb5843b5d2e84af0b" name="a5f7267cc7b3ddecbb5843b5d2e84af0b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5f7267cc7b3ddecbb5843b5d2e84af0b">&#9670;&#160;</a></span>ReadUnstructuredVTK()</h2>
+<a id="afebcfe40c817e143754874a50aff9790" name="afebcfe40c817e143754874a50aff9790"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afebcfe40c817e143754874a50aff9790">&#9670;&#160;</a></span>ReadUnstructuredVTK()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -241,7 +252,12 @@ template&lt;unsigned int dim, typename number&gt; </div>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="structSpatialDiscretization.html">SpatialDiscretization</a>&lt; dim &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>_spatial_discretization</em></span>&#160;)</td>
+          <td class="paramtype">const <a class="el" href="structSpatialDiscretization.html">SpatialDiscretization</a>&lt; dim &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>_spatial_discretization</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const dealii::RTree&lt; std::pair&lt; dealii::BoundingBox&lt; dim &gt;, unsigned int &gt; &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>global_rtree</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -276,7 +292,7 @@ template&lt;unsigned int dim, typename number&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>Get the number of cells. </p>
+<p>Get the number of cells in the entire input file. </p>
 
 </div>
 </div>
@@ -305,7 +321,7 @@ template&lt;unsigned int dim, typename number&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>Get the number of points. </p>
+<p>Get the number of points in the entire input file. </p>
 
 </div>
 </div>
@@ -334,7 +350,34 @@ template&lt;unsigned int dim, typename number&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>Get the vtk output. </p>
+<p>Get the vtk output (this rank's portion only) </p>
+
+</div>
+</div>
+<a id="a635904e493ed1ddf13324576db8ae971" name="a635904e493ed1ddf13324576db8ae971"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a635904e493ed1ddf13324576db8ae971">&#9670;&#160;</a></span>get_point_data_names()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;unsigned int dim, typename number&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt; std::string &gt; <a class="el" href="classReadUnstructuredVTK.html">ReadUnstructuredVTK</a>&lt; dim, number &gt;::get_point_data_names </td>
+          <td>(</td>
+          <td class="paramtype">unsigned int</td>          <td class="paramname"><span class="paramname"><em>n_components</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
 
 </div>
 </div>
@@ -466,6 +509,33 @@ template&lt;unsigned int dim, typename number&gt; </div>
 
 </div>
 </div>
+<a id="a6b8af8420016871e95b35dbd1e5e77ee" name="a6b8af8420016871e95b35dbd1e5e77ee"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6b8af8420016871e95b35dbd1e5e77ee">&#9670;&#160;</a></span>point_to_string()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;unsigned int dim, typename number&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string <a class="el" href="classReadUnstructuredVTK.html">ReadUnstructuredVTK</a>&lt; dim, number &gt;::point_to_string </td>
+          <td>(</td>
+          <td class="paramtype">const dealii::Point&lt; dim &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>point</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="aaa708de479767511c6f86fbb2a75c040" name="aaa708de479767511c6f86fbb2a75c040"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aaa708de479767511c6f86fbb2a75c040">&#9670;&#160;</a></span>print_file()</h2>
 
@@ -498,6 +568,58 @@ template&lt;unsigned int dim, typename number&gt; </div>
 </div>
 </div>
 <h2 class="groupheader">Member Data Documentation</h2>
+<a id="a1c9dcbb2f852876cec5d1045b337efc1" name="a1c9dcbb2f852876cec5d1045b337efc1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1c9dcbb2f852876cec5d1045b337efc1">&#9670;&#160;</a></span>cell_locator</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;unsigned int dim, typename number&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">vtkNew&lt;vtkCellLocator&gt; <a class="el" href="classReadUnstructuredVTK.html">ReadUnstructuredVTK</a>&lt; dim, number &gt;::cell_locator</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Locator for interpolation. </p>
+
+</div>
+</div>
+<a id="abfb8165c60ad398097e999f24dcd5480" name="abfb8165c60ad398097e999f24dcd5480"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abfb8165c60ad398097e999f24dcd5480">&#9670;&#160;</a></span>data</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;unsigned int dim, typename number&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">vtkNew&lt;vtkUnstructuredGrid&gt; <a class="el" href="classReadUnstructuredVTK.html">ReadUnstructuredVTK</a>&lt; dim, number &gt;::data</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Contains this rank's portion of the mesh and point data. </p>
+
+</div>
+</div>
 <a id="a7d5fdfbd5d037e0d5e42eee998c73e30" name="a7d5fdfbd5d037e0d5e42eee998c73e30"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a7d5fdfbd5d037e0d5e42eee998c73e30">&#9670;&#160;</a></span>n_cells</h2>
 
@@ -520,7 +642,7 @@ template&lt;unsigned int dim, typename number&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>Number of cells. </p>
+<p>Number of cells (total, in the entire input file) </p>
 
 </div>
 </div>
@@ -546,7 +668,7 @@ template&lt;unsigned int dim, typename number&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>Number of points. </p>
+<p>Number of points (total, in the entire input file) </p>
 
 </div>
 </div>
@@ -651,32 +773,6 @@ template&lt;unsigned int dim, typename number&gt; </div>
 </div><div class="memdoc">
 
 <p>Number of vectors in file. </p>
-
-</div>
-</div>
-<a id="aae197959e5362d5bf2b2faeb18600b08" name="aae197959e5362d5bf2b2faeb18600b08"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aae197959e5362d5bf2b2faeb18600b08">&#9670;&#160;</a></span>reader</h2>
-
-<div class="memitem">
-<div class="memproto">
-<div class="memtemplate">
-template&lt;unsigned int dim, typename number&gt; </div>
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">vtkNew&lt;vtkUnstructuredGridReader&gt; <a class="el" href="classReadUnstructuredVTK.html">ReadUnstructuredVTK</a>&lt; dim, number &gt;::reader</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Reader for the vtk file. </p>
 
 </div>
 </div>

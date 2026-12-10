@@ -5,17 +5,17 @@
  -->
 <!-- Title: /__w/phaseField/phaseField/include/prismspf/user_inputs/io_parameters.h Pages: 1 -->
 <svg width="1510pt" height="782pt"
- viewBox="0.00 0.00 1510.12 781.75" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+ viewBox="0.00 0.00 1509.75 781.75" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 777.75)">
 <title>/__w/phaseField/phaseField/include/prismspf/user_inputs/io_parameters.h</title>
 <!-- Node1 -->
 <g id="Node000001" class="node">
 <title>Node1</title>
 <g id="a_Node000001"><a xlink:title=" ">
-<polygon fill="#999999" stroke="#666666" points="1317,-773.75 1157.75,-773.75 1157.75,-727.5 1317,-727.5 1317,-773.75"/>
-<text text-anchor="start" x="1165.75" y="-760.25" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
-<text text-anchor="start" x="1165.75" y="-747.5" font-family="Helvetica,sans-Serif" font-size="10.00">/include/prismspf/user_inputs</text>
-<text text-anchor="middle" x="1237.38" y="-734.75" font-family="Helvetica,sans-Serif" font-size="10.00">/io_parameters.h</text>
+<polygon fill="#999999" stroke="#666666" points="1194.62,-773.75 1035.38,-773.75 1035.38,-727.5 1194.62,-727.5 1194.62,-773.75"/>
+<text text-anchor="start" x="1043.38" y="-760.25" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
+<text text-anchor="start" x="1043.38" y="-747.5" font-family="Helvetica,sans-Serif" font-size="10.00">/include/prismspf/user_inputs</text>
+<text text-anchor="middle" x="1115" y="-734.75" font-family="Helvetica,sans-Serif" font-size="10.00">/io_parameters.h</text>
 </a>
 </g>
 </g>
@@ -23,10 +23,10 @@
 <g id="Node000002" class="node">
 <title>Node2</title>
 <g id="a_Node000002"><a xlink:href="solution__output_8h.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="1411.38,-444.75 1245.38,-444.75 1245.38,-398.5 1411.38,-398.5 1411.38,-444.75"/>
-<text text-anchor="start" x="1253.38" y="-431.25" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
-<text text-anchor="start" x="1253.38" y="-418.5" font-family="Helvetica,sans-Serif" font-size="10.00">/include/prismspf/core/solution</text>
-<text text-anchor="middle" x="1328.38" y="-405.75" font-family="Helvetica,sans-Serif" font-size="10.00">_output.h</text>
+<polygon fill="white" stroke="#666666" points="1412,-444.75 1246,-444.75 1246,-398.5 1412,-398.5 1412,-444.75"/>
+<text text-anchor="start" x="1254" y="-431.25" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
+<text text-anchor="start" x="1254" y="-418.5" font-family="Helvetica,sans-Serif" font-size="10.00">/include/prismspf/core/solution</text>
+<text text-anchor="middle" x="1329" y="-405.75" font-family="Helvetica,sans-Serif" font-size="10.00">_output.h</text>
 </a>
 </g>
 </g>
@@ -34,8 +34,8 @@
 <g id="edge1_Node000001_Node000002" class="edge">
 <title>Node1&#45;&gt;Node2</title>
 <g id="a_edge1_Node000001_Node000002"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M1246.61,-716.43C1265.17,-649.76 1306.53,-501.13 1322.2,-444.83"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="1243.34,-715.12 1244.04,-725.69 1250.09,-717 1243.34,-715.12"/>
+<path fill="none" stroke="#63b8ff" d="M1153.99,-720.19C1186.23,-694.1 1231.22,-653.38 1260,-609.25 1295,-555.58 1315.51,-481.7 1324.15,-445.08"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="1152.08,-717.23 1146.45,-726.2 1156.45,-722.71 1152.08,-717.23"/>
 </a>
 </g>
 </g>
@@ -43,10 +43,10 @@
 <g id="Node000005" class="node">
 <title>Node5</title>
 <g id="a_Node000005"><a xlink:href="read__field__base_8h.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="471.75,-691.5 323,-691.5 323,-645.25 471.75,-645.25 471.75,-691.5"/>
-<text text-anchor="start" x="331" y="-678" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
-<text text-anchor="start" x="331" y="-665.25" font-family="Helvetica,sans-Serif" font-size="10.00">/include/prismspf/field</text>
-<text text-anchor="middle" x="397.38" y="-652.5" font-family="Helvetica,sans-Serif" font-size="10.00">_input/read_field_base.h</text>
+<polygon fill="white" stroke="#666666" points="343.38,-691.5 194.62,-691.5 194.62,-645.25 343.38,-645.25 343.38,-691.5"/>
+<text text-anchor="start" x="202.62" y="-678" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
+<text text-anchor="start" x="202.62" y="-665.25" font-family="Helvetica,sans-Serif" font-size="10.00">/include/prismspf/field</text>
+<text text-anchor="middle" x="269" y="-652.5" font-family="Helvetica,sans-Serif" font-size="10.00">_input/read_field_base.h</text>
 </a>
 </g>
 </g>
@@ -54,8 +54,8 @@
 <g id="edge5_Node000001_Node000005" class="edge">
 <title>Node1&#45;&gt;Node5</title>
 <g id="a_edge5_Node000001_Node000005"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M1146.37,-740.93C979.2,-724.96 626.26,-691.24 472.09,-676.51"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="1145.8,-744.39 1156.09,-741.86 1146.46,-737.42 1145.8,-744.39"/>
+<path fill="none" stroke="#63b8ff" d="M1023.72,-740.97C855.33,-724.99 498.85,-691.18 343.73,-676.46"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="1023.24,-744.44 1033.52,-741.9 1023.9,-737.47 1023.24,-744.44"/>
 </a>
 </g>
 </g>
@@ -63,19 +63,19 @@
 <g id="Node000010" class="node">
 <title>Node10</title>
 <g id="a_Node000010"><a xlink:href="user__input__parameters_8h.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="1241,-691.5 1081.75,-691.5 1081.75,-645.25 1241,-645.25 1241,-691.5"/>
-<text text-anchor="start" x="1089.75" y="-678" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
-<text text-anchor="start" x="1089.75" y="-665.25" font-family="Helvetica,sans-Serif" font-size="10.00">/include/prismspf/user_inputs</text>
-<text text-anchor="middle" x="1161.38" y="-652.5" font-family="Helvetica,sans-Serif" font-size="10.00">/user_input_parameters.h</text>
+<polygon fill="white" stroke="#666666" points="960.62,-691.5 801.38,-691.5 801.38,-645.25 960.62,-645.25 960.62,-691.5"/>
+<text text-anchor="start" x="809.38" y="-678" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
+<text text-anchor="start" x="809.38" y="-665.25" font-family="Helvetica,sans-Serif" font-size="10.00">/include/prismspf/user_inputs</text>
+<text text-anchor="middle" x="881" y="-652.5" font-family="Helvetica,sans-Serif" font-size="10.00">/user_input_parameters.h</text>
 </a>
 </g>
 </g>
 <!-- Node1&#45;&gt;Node10 -->
-<g id="edge11_Node000001_Node000010" class="edge">
+<g id="edge12_Node000001_Node000010" class="edge">
 <title>Node1&#45;&gt;Node10</title>
-<g id="a_edge11_Node000001_Node000010"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M1208.3,-718.92C1199.78,-709.93 1190.63,-700.27 1182.7,-691.89"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="1205.75,-721.32 1215.16,-726.17 1210.83,-716.5 1205.75,-721.32"/>
+<g id="a_edge12_Node000001_Node000010"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M1038.47,-723.38C1008.83,-713.21 975.24,-701.69 946.72,-691.91"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="1037.17,-726.63 1047.76,-726.57 1039.44,-720.01 1037.17,-726.63"/>
 </a>
 </g>
 </g>
@@ -83,18 +83,18 @@
 <g id="Node000032" class="node">
 <title>Node32</title>
 <g id="a_Node000032"><a xlink:href="io__parameters_8cc.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="1502.12,-685.12 1322.62,-685.12 1322.62,-651.62 1502.12,-651.62 1502.12,-685.12"/>
-<text text-anchor="start" x="1330.62" y="-671.62" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
-<text text-anchor="middle" x="1412.38" y="-658.88" font-family="Helvetica,sans-Serif" font-size="10.00">/src/user_inputs/io_parameters.cc</text>
+<polygon fill="white" stroke="#666666" points="1501.75,-685.12 1322.25,-685.12 1322.25,-651.62 1501.75,-651.62 1501.75,-685.12"/>
+<text text-anchor="start" x="1330.25" y="-671.62" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
+<text text-anchor="middle" x="1412" y="-658.88" font-family="Helvetica,sans-Serif" font-size="10.00">/src/user_inputs/io_parameters.cc</text>
 </a>
 </g>
 </g>
 <!-- Node1&#45;&gt;Node32 -->
-<g id="edge58_Node000001_Node000032" class="edge">
+<g id="edge59_Node000001_Node000032" class="edge">
 <title>Node1&#45;&gt;Node32</title>
-<g id="a_edge58_Node000001_Node000032"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M1296.97,-722.29C1323.64,-710.07 1354.16,-696.07 1377.11,-685.55"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="1295.59,-719.08 1287.96,-726.43 1298.51,-725.44 1295.59,-719.08"/>
+<g id="a_edge59_Node000001_Node000032"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M1205.9,-725.06C1253.4,-712.23 1310.21,-696.88 1352.14,-685.55"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="1205.18,-721.63 1196.44,-727.62 1207.01,-728.39 1205.18,-721.63"/>
 </a>
 </g>
 </g>
@@ -102,8 +102,8 @@
 <g id="edge2_Node000002_Node000002" class="edge">
 <title>Node2&#45;&gt;Node2</title>
 <g id="a_edge2_Node000002_Node000002"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M1422.27,-431.4C1426.75,-428.95 1429.38,-425.69 1429.38,-421.62 1429.38,-414.96 1422.3,-410.45 1411.58,-408.11"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="1421.3,-428.04 1413.01,-434.64 1423.61,-434.64 1421.3,-428.04"/>
+<path fill="none" stroke="#63b8ff" d="M1422.89,-431.4C1427.37,-428.95 1430,-425.69 1430,-421.62 1430,-414.96 1422.92,-410.45 1412.21,-408.11"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="1421.92,-428.04 1413.64,-434.64 1424.23,-434.64 1421.92,-428.04"/>
 </a>
 </g>
 </g>
@@ -111,9 +111,9 @@
 <g id="Node000003" class="node">
 <title>Node3</title>
 <g id="a_Node000003"><a xlink:href="problem_8cc.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="1230.75,-33.5 1082,-33.5 1082,0 1230.75,0 1230.75,-33.5"/>
-<text text-anchor="start" x="1090" y="-20" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
-<text text-anchor="middle" x="1156.38" y="-7.25" font-family="Helvetica,sans-Serif" font-size="10.00">/src/core/problem.cc</text>
+<polygon fill="white" stroke="#666666" points="763.38,-33.5 614.62,-33.5 614.62,0 763.38,0 763.38,-33.5"/>
+<text text-anchor="start" x="622.62" y="-20" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
+<text text-anchor="middle" x="689" y="-7.25" font-family="Helvetica,sans-Serif" font-size="10.00">/src/core/problem.cc</text>
 </a>
 </g>
 </g>
@@ -121,8 +121,8 @@
 <g id="edge3_Node000002_Node000003" class="edge">
 <title>Node2&#45;&gt;Node3</title>
 <g id="a_edge3_Node000002_Node000003"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M1293.3,-390.09C1285.68,-381.85 1278.41,-372.43 1273.38,-362.5 1252.07,-320.44 1254.38,-305.28 1254.38,-258.12 1254.38,-258.12 1254.38,-258.12 1254.38,-173.88 1254.38,-123.53 1238.92,-110.97 1210.38,-69.5 1201.1,-56.02 1187.87,-43.28 1176.83,-33.81"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="1290.72,-392.46 1300.22,-397.15 1295.72,-387.56 1290.72,-392.46"/>
+<path fill="none" stroke="#63b8ff" d="M1294.57,-390C1287.09,-381.76 1279.94,-372.37 1275,-362.5 1253.88,-320.34 1256,-305.28 1256,-258.12 1256,-258.12 1256,-258.12 1256,-173.88 1256,-126.28 1267.79,-100.88 1232,-69.5 1197.53,-39.28 904.58,-25.17 763.86,-20.09"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="1291.9,-392.27 1301.35,-397.05 1296.94,-387.42 1291.9,-392.27"/>
 </a>
 </g>
 </g>
@@ -130,9 +130,9 @@
 <g id="Node000004" class="node">
 <title>Node4</title>
 <g id="a_Node000004"><a xlink:href="solution__output_8cc.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="1432.12,-356.12 1282.62,-356.12 1282.62,-322.62 1432.12,-322.62 1432.12,-356.12"/>
-<text text-anchor="start" x="1290.62" y="-342.62" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
-<text text-anchor="middle" x="1357.38" y="-329.88" font-family="Helvetica,sans-Serif" font-size="10.00">/src/core/solution_output.cc</text>
+<polygon fill="white" stroke="#666666" points="1433.75,-356.12 1284.25,-356.12 1284.25,-322.62 1433.75,-322.62 1433.75,-356.12"/>
+<text text-anchor="start" x="1292.25" y="-342.62" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
+<text text-anchor="middle" x="1359" y="-329.88" font-family="Helvetica,sans-Serif" font-size="10.00">/src/core/solution_output.cc</text>
 </a>
 </g>
 </g>
@@ -140,8 +140,8 @@
 <g id="edge4_Node000002_Node000004" class="edge">
 <title>Node2&#45;&gt;Node4</title>
 <g id="a_edge4_Node000002_Node000004"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M1340.35,-387.5C1344.21,-376.79 1348.33,-365.4 1351.55,-356.5"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="1337.07,-386.25 1336.97,-396.85 1343.66,-388.63 1337.07,-386.25"/>
+<path fill="none" stroke="#63b8ff" d="M1341.38,-387.5C1345.39,-376.79 1349.64,-365.4 1352.97,-356.5"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="1338.11,-386.26 1337.89,-396.85 1344.67,-388.71 1338.11,-386.26"/>
 </a>
 </g>
 </g>
@@ -149,10 +149,10 @@
 <g id="Node000006" class="node">
 <title>Node6</title>
 <g id="a_Node000006"><a xlink:href="read__binary_8h.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="387.75,-609.25 239,-609.25 239,-563 387.75,-563 387.75,-609.25"/>
-<text text-anchor="start" x="247" y="-595.75" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
-<text text-anchor="start" x="247" y="-583" font-family="Helvetica,sans-Serif" font-size="10.00">/include/prismspf/field</text>
-<text text-anchor="middle" x="313.38" y="-570.25" font-family="Helvetica,sans-Serif" font-size="10.00">_input/read_binary.h</text>
+<polygon fill="white" stroke="#666666" points="394.38,-609.25 245.62,-609.25 245.62,-563 394.38,-563 394.38,-609.25"/>
+<text text-anchor="start" x="253.62" y="-595.75" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
+<text text-anchor="start" x="253.62" y="-583" font-family="Helvetica,sans-Serif" font-size="10.00">/include/prismspf/field</text>
+<text text-anchor="middle" x="320" y="-570.25" font-family="Helvetica,sans-Serif" font-size="10.00">_input/read_binary.h</text>
 </a>
 </g>
 </g>
@@ -160,8 +160,8 @@
 <g id="edge6_Node000005_Node000006" class="edge">
 <title>Node5&#45;&gt;Node6</title>
 <g id="a_edge6_Node000005_Node000006"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M365.82,-637.22C356.24,-628.08 345.89,-618.19 336.94,-609.64"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="363.23,-639.6 372.88,-643.98 368.07,-634.54 363.23,-639.6"/>
+<path fill="none" stroke="#63b8ff" d="M289.22,-635.55C294.73,-626.88 300.59,-617.67 305.69,-609.64"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="286.43,-633.43 284.02,-643.74 292.34,-637.18 286.43,-633.43"/>
 </a>
 </g>
 </g>
@@ -169,19 +169,19 @@
 <g id="Node000007" class="node">
 <title>Node7</title>
 <g id="a_Node000007"><a xlink:href="read__field__factory_8h.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="387.75,-527 239,-527 239,-480.75 387.75,-480.75 387.75,-527"/>
-<text text-anchor="start" x="247" y="-513.5" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
-<text text-anchor="start" x="247" y="-500.75" font-family="Helvetica,sans-Serif" font-size="10.00">/include/prismspf/field</text>
-<text text-anchor="middle" x="313.38" y="-488" font-family="Helvetica,sans-Serif" font-size="10.00">_input/read_field_factory.h</text>
+<polygon fill="white" stroke="#666666" points="292.38,-527 143.62,-527 143.62,-480.75 292.38,-480.75 292.38,-527"/>
+<text text-anchor="start" x="151.62" y="-513.5" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
+<text text-anchor="start" x="151.62" y="-500.75" font-family="Helvetica,sans-Serif" font-size="10.00">/include/prismspf/field</text>
+<text text-anchor="middle" x="218" y="-488" font-family="Helvetica,sans-Serif" font-size="10.00">_input/read_field_factory.h</text>
 </a>
 </g>
 </g>
 <!-- Node5&#45;&gt;Node7 -->
-<g id="edge9_Node000005_Node000007" class="edge">
+<g id="edge10_Node000005_Node000007" class="edge">
 <title>Node5&#45;&gt;Node7</title>
-<g id="a_edge9_Node000005_Node000007"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M311.98,-658.21C281.1,-650.3 249.23,-635.77 230.38,-609.25 218.47,-592.5 220.88,-581.23 230.38,-563 238.09,-548.18 251.51,-536.35 265.34,-527.34"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="310.83,-661.54 321.36,-660.4 312.42,-654.72 310.83,-661.54"/>
+<g id="a_edge10_Node000005_Node000007"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M248.83,-635.09C244.39,-626.9 240.09,-617.95 237,-609.25 227.31,-582 222.36,-548.92 219.98,-527.41"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="245.72,-636.7 253.7,-643.67 251.8,-633.24 245.72,-636.7"/>
 </a>
 </g>
 </g>
@@ -189,19 +189,19 @@
 <g id="Node000009" class="node">
 <title>Node9</title>
 <g id="a_Node000009"><a xlink:href="read__vtk_8h.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="554.75,-609.25 406,-609.25 406,-563 554.75,-563 554.75,-609.25"/>
-<text text-anchor="start" x="414" y="-595.75" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
-<text text-anchor="start" x="414" y="-583" font-family="Helvetica,sans-Serif" font-size="10.00">/include/prismspf/field</text>
-<text text-anchor="middle" x="480.38" y="-570.25" font-family="Helvetica,sans-Serif" font-size="10.00">_input/read_vtk.h</text>
+<polygon fill="white" stroke="#666666" points="190.38,-609.25 41.62,-609.25 41.62,-563 190.38,-563 190.38,-609.25"/>
+<text text-anchor="start" x="49.62" y="-595.75" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
+<text text-anchor="start" x="49.62" y="-583" font-family="Helvetica,sans-Serif" font-size="10.00">/include/prismspf/field</text>
+<text text-anchor="middle" x="116" y="-570.25" font-family="Helvetica,sans-Serif" font-size="10.00">_input/read_vtk.h</text>
 </a>
 </g>
 </g>
 <!-- Node5&#45;&gt;Node9 -->
-<g id="edge10_Node000005_Node000009" class="edge">
+<g id="edge11_Node000005_Node000009" class="edge">
 <title>Node5&#45;&gt;Node9</title>
-<g id="a_edge10_Node000005_Node000009"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M428.56,-637.22C438.02,-628.08 448.24,-618.19 457.09,-609.64"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="426.34,-634.5 421.58,-643.97 431.21,-639.53 426.34,-634.5"/>
+<g id="a_edge11_Node000005_Node000009"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M215.88,-639.51C197.28,-629.76 176.64,-618.93 158.97,-609.66"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="214.15,-642.56 224.63,-644.1 217.4,-636.36 214.15,-642.56"/>
 </a>
 </g>
 </g>
@@ -209,8 +209,17 @@
 <g id="edge7_Node000006_Node000007" class="edge">
 <title>Node6&#45;&gt;Node7</title>
 <g id="a_edge7_Node000006_Node000007"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M313.38,-551.34C313.38,-543.25 313.38,-534.82 313.38,-527.39"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="309.88,-551.26 313.38,-561.26 316.88,-551.26 309.88,-551.26"/>
+<path fill="none" stroke="#63b8ff" d="M282.47,-555.6C270.57,-546.24 257.62,-536.05 246.47,-527.27"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="280.1,-558.19 290.13,-561.62 284.43,-552.69 280.1,-558.19"/>
+</a>
+</g>
+</g>
+<!-- Node7&#45;&gt;Node3 -->
+<g id="edge9_Node000007_Node000003" class="edge">
+<title>Node7&#45;&gt;Node3</title>
+<g id="a_edge9_Node000007_Node000003"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M132.79,-477.2C71.65,-452.91 0,-409.65 0,-340.38 0,-340.38 0,-340.38 0,-173.88 0,-111.44 435.91,-49.55 614.28,-26.84"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="131.28,-480.37 141.87,-480.69 133.79,-473.84 131.28,-480.37"/>
 </a>
 </g>
 </g>
@@ -218,9 +227,9 @@
 <g id="Node000008" class="node">
 <title>Node8</title>
 <g id="a_Node000008"><a xlink:href="initial__conditions_8cc.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="408.88,-438.38 251.88,-438.38 251.88,-404.88 408.88,-404.88 408.88,-438.38"/>
-<text text-anchor="start" x="259.88" y="-424.88" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
-<text text-anchor="middle" x="330.38" y="-412.12" font-family="Helvetica,sans-Serif" font-size="10.00">/src/core/initial_conditions.cc</text>
+<polygon fill="white" stroke="#666666" points="313.5,-438.38 156.5,-438.38 156.5,-404.88 313.5,-404.88 313.5,-438.38"/>
+<text text-anchor="start" x="164.5" y="-424.88" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
+<text text-anchor="middle" x="235" y="-412.12" font-family="Helvetica,sans-Serif" font-size="10.00">/src/core/initial_conditions.cc</text>
 </a>
 </g>
 </g>
@@ -228,26 +237,26 @@
 <g id="edge8_Node000007_Node000008" class="edge">
 <title>Node7&#45;&gt;Node8</title>
 <g id="a_edge8_Node000007_Node000008"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M320.46,-469.41C322.71,-458.8 325.09,-447.56 326.96,-438.75"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="317.07,-468.53 318.42,-479.04 323.92,-469.98 317.07,-468.53"/>
+<path fill="none" stroke="#63b8ff" d="M225.09,-469.41C227.34,-458.8 229.72,-447.56 231.58,-438.75"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="221.7,-468.53 223.05,-479.04 228.55,-469.98 221.7,-468.53"/>
 </a>
 </g>
 </g>
 <!-- Node10&#45;&gt;Node2 -->
-<g id="edge50_Node000010_Node000002" class="edge">
+<g id="edge51_Node000010_Node000002" class="edge">
 <title>Node10&#45;&gt;Node2</title>
-<g id="a_edge50_Node000010_Node000002"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M1191.53,-636.54C1199.11,-628.05 1206.91,-618.59 1213.38,-609.25 1250.02,-556.28 1244.78,-534.43 1280.38,-480.75 1288.55,-468.42 1298.86,-455.65 1307.83,-445.23"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="1188.97,-634.15 1184.8,-643.89 1194.13,-638.88 1188.97,-634.15"/>
+<g id="a_edge51_Node000010_Node000002"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M972.48,-662.49C1062.96,-655.89 1193.36,-641.06 1232,-609.25 1279.07,-570.5 1249.23,-533.38 1280,-480.75 1287.46,-467.99 1297.77,-455.27 1307.01,-444.99"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="972.34,-658.99 962.61,-663.19 972.83,-665.97 972.34,-658.99"/>
 </a>
 </g>
 </g>
 <!-- Node10&#45;&gt;Node3 -->
-<g id="edge56_Node000010_Node000003" class="edge">
+<g id="edge57_Node000010_Node000003" class="edge">
 <title>Node10&#45;&gt;Node3</title>
-<g id="a_edge56_Node000010_Node000003"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M1252.21,-656.54C1340.18,-640.39 1460.38,-600.77 1460.38,-504.88 1460.38,-504.88 1460.38,-504.88 1460.38,-173.88 1460.38,-71.08 1321.14,-35.92 1231.13,-23.92"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="1251.84,-653.05 1242.6,-658.23 1253.05,-659.95 1251.84,-653.05"/>
+<g id="a_edge57_Node000010_Node000003"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M972.37,-662.05C1054.81,-655.28 1167.79,-640.48 1199,-609.25 1232.33,-575.9 1218,-552.03 1218,-504.88 1218,-504.88 1218,-504.88 1218,-173.88 1218,-80.27 909.49,-38.58 763.67,-24.1"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="972.15,-658.55 962.46,-662.83 972.7,-665.53 972.15,-658.55"/>
 </a>
 </g>
 </g>
@@ -255,19 +264,19 @@
 <g id="Node000011" class="node">
 <title>Node11</title>
 <g id="a_Node000011"><a xlink:href="pde__operator__base_8h.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="758.75,-609.25 610,-609.25 610,-563 758.75,-563 758.75,-609.25"/>
-<text text-anchor="start" x="618" y="-595.75" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
-<text text-anchor="start" x="618" y="-583" font-family="Helvetica,sans-Serif" font-size="10.00">/include/prismspf/core/pde</text>
-<text text-anchor="middle" x="684.38" y="-570.25" font-family="Helvetica,sans-Serif" font-size="10.00">_operator_base.h</text>
+<polygon fill="white" stroke="#666666" points="589.38,-609.25 440.62,-609.25 440.62,-563 589.38,-563 589.38,-609.25"/>
+<text text-anchor="start" x="448.62" y="-595.75" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
+<text text-anchor="start" x="448.62" y="-583" font-family="Helvetica,sans-Serif" font-size="10.00">/include/prismspf/core/pde</text>
+<text text-anchor="middle" x="515" y="-570.25" font-family="Helvetica,sans-Serif" font-size="10.00">_operator_base.h</text>
 </a>
 </g>
 </g>
 <!-- Node10&#45;&gt;Node11 -->
-<g id="edge12_Node000010_Node000011" class="edge">
+<g id="edge13_Node000010_Node000011" class="edge">
 <title>Node10&#45;&gt;Node11</title>
-<g id="a_edge12_Node000010_Node000011"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M1070.49,-656.83C990.52,-646.87 871.14,-630.32 768.38,-609.25 765.27,-608.61 762.11,-607.93 758.93,-607.22"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="1069.66,-660.26 1080.01,-658.01 1070.51,-653.31 1069.66,-660.26"/>
+<g id="a_edge13_Node000010_Node000011"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M790.12,-649.33C735.72,-638.29 665.26,-623.58 603,-609.25 598.7,-608.26 594.29,-607.22 589.84,-606.16"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="789.15,-652.71 799.64,-651.26 790.54,-645.85 789.15,-652.71"/>
 </a>
 </g>
 </g>
@@ -275,19 +284,19 @@
 <g id="Node000012" class="node">
 <title>Node12</title>
 <g id="a_Node000012"><a xlink:href="grain__reassignment_8h.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="1227.75,-444.75 1079,-444.75 1079,-398.5 1227.75,-398.5 1227.75,-444.75"/>
-<text text-anchor="start" x="1087" y="-431.25" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
-<text text-anchor="start" x="1087" y="-418.5" font-family="Helvetica,sans-Serif" font-size="10.00">/include/prismspf/grains</text>
-<text text-anchor="middle" x="1153.38" y="-405.75" font-family="Helvetica,sans-Serif" font-size="10.00">/grain_reassignment.h</text>
+<polygon fill="white" stroke="#666666" points="767.38,-444.75 618.62,-444.75 618.62,-398.5 767.38,-398.5 767.38,-444.75"/>
+<text text-anchor="start" x="626.62" y="-431.25" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
+<text text-anchor="start" x="626.62" y="-418.5" font-family="Helvetica,sans-Serif" font-size="10.00">/include/prismspf/grains</text>
+<text text-anchor="middle" x="693" y="-405.75" font-family="Helvetica,sans-Serif" font-size="10.00">/grain_reassignment.h</text>
 </a>
 </g>
 </g>
 <!-- Node10&#45;&gt;Node12 -->
-<g id="edge51_Node000010_Node000012" class="edge">
+<g id="edge52_Node000010_Node000012" class="edge">
 <title>Node10&#45;&gt;Node12</title>
-<g id="a_edge51_Node000010_Node000012"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M1183.57,-635.07C1188.02,-626.99 1192.04,-618.09 1194.38,-609.25 1208.96,-554.03 1211.64,-535.19 1194.38,-480.75 1190.27,-467.8 1182.12,-455.25 1174.16,-445.14"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="1180.66,-633.13 1178.57,-643.52 1186.68,-636.69 1180.66,-633.13"/>
+<g id="a_edge52_Node000010_Node000012"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M828.06,-639.14C788.65,-615.02 737.45,-576.38 712,-527 698.59,-500.97 694.51,-467.01 693.34,-445.01"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="826.12,-642.06 836.5,-644.19 829.71,-636.05 826.12,-642.06"/>
 </a>
 </g>
 </g>
@@ -295,19 +304,19 @@
 <g id="Node000021" class="node">
 <title>Node21</title>
 <g id="a_Node000021"><a xlink:href="solve__context_8h.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="1010.75,-527 862,-527 862,-480.75 1010.75,-480.75 1010.75,-527"/>
-<text text-anchor="start" x="870" y="-513.5" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
-<text text-anchor="start" x="870" y="-500.75" font-family="Helvetica,sans-Serif" font-size="10.00">/include/prismspf/solvers</text>
-<text text-anchor="middle" x="936.38" y="-488" font-family="Helvetica,sans-Serif" font-size="10.00">/solve_context.h</text>
+<polygon fill="white" stroke="#666666" points="869.38,-527 720.62,-527 720.62,-480.75 869.38,-480.75 869.38,-527"/>
+<text text-anchor="start" x="728.62" y="-513.5" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
+<text text-anchor="start" x="728.62" y="-500.75" font-family="Helvetica,sans-Serif" font-size="10.00">/include/prismspf/solvers</text>
+<text text-anchor="middle" x="795" y="-488" font-family="Helvetica,sans-Serif" font-size="10.00">/solve_context.h</text>
 </a>
 </g>
 </g>
 <!-- Node10&#45;&gt;Node21 -->
-<g id="edge53_Node000010_Node000021" class="edge">
+<g id="edge54_Node000010_Node000021" class="edge">
 <title>Node10&#45;&gt;Node21</title>
-<g id="a_edge53_Node000010_Node000021"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M1157.04,-633.81C1152.4,-610.95 1142.87,-581.58 1123.38,-563 1093.11,-534.15 1048.76,-519.6 1010.84,-512.28"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="1153.58,-634.36 1158.78,-643.59 1160.48,-633.13 1153.58,-634.36"/>
+<g id="a_edge54_Node000010_Node000021"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M835.37,-637.73C825.96,-629.58 817.08,-619.99 811,-609.25 796.55,-583.72 793.92,-549.33 793.97,-527.13"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="832.95,-640.27 842.92,-643.85 837.35,-634.84 832.95,-640.27"/>
 </a>
 </g>
 </g>
@@ -315,19 +324,19 @@
 <g id="Node000025" class="node">
 <title>Node25</title>
 <g id="a_Node000025"><a xlink:href="nucleation__manager_8h.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="1061.38,-444.75 907.38,-444.75 907.38,-398.5 1061.38,-398.5 1061.38,-444.75"/>
-<text text-anchor="start" x="915.38" y="-431.25" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
-<text text-anchor="start" x="915.38" y="-418.5" font-family="Helvetica,sans-Serif" font-size="10.00">/include/prismspf/nucleation</text>
-<text text-anchor="middle" x="984.38" y="-405.75" font-family="Helvetica,sans-Serif" font-size="10.00">/nucleation_manager.h</text>
+<polygon fill="white" stroke="#666666" points="1190,-444.75 1036,-444.75 1036,-398.5 1190,-398.5 1190,-444.75"/>
+<text text-anchor="start" x="1044" y="-431.25" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
+<text text-anchor="start" x="1044" y="-418.5" font-family="Helvetica,sans-Serif" font-size="10.00">/include/prismspf/nucleation</text>
+<text text-anchor="middle" x="1113" y="-405.75" font-family="Helvetica,sans-Serif" font-size="10.00">/nucleation_manager.h</text>
 </a>
 </g>
 </g>
 <!-- Node10&#45;&gt;Node25 -->
-<g id="edge52_Node000010_Node000025" class="edge">
+<g id="edge53_Node000010_Node000025" class="edge">
 <title>Node10&#45;&gt;Node25</title>
-<g id="a_edge52_Node000010_Node000025"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M1164.46,-633.34C1164.91,-611.99 1162.68,-584.52 1151.38,-563 1123.46,-509.85 1066.09,-468.71 1026.45,-445.07"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="1160.96,-633.16 1164.02,-643.3 1167.96,-633.46 1160.96,-633.16"/>
+<g id="a_edge53_Node000010_Node000025"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M855.86,-635.7C842.05,-614.2 830.26,-585.67 844,-563 867.58,-524.09 981.83,-473.77 1053.64,-445.16"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="852.87,-637.52 861.41,-643.79 858.64,-633.56 852.87,-637.52"/>
 </a>
 </g>
 </g>
@@ -335,19 +344,19 @@
 <g id="Node000026" class="node">
 <title>Node26</title>
 <g id="a_Node000026"><a xlink:href="solver__base_8h.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="656.75,-444.75 508,-444.75 508,-398.5 656.75,-398.5 656.75,-444.75"/>
-<text text-anchor="start" x="516" y="-431.25" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
-<text text-anchor="start" x="516" y="-418.5" font-family="Helvetica,sans-Serif" font-size="10.00">/include/prismspf/solvers</text>
-<text text-anchor="middle" x="582.38" y="-405.75" font-family="Helvetica,sans-Serif" font-size="10.00">/solver_base.h</text>
+<polygon fill="white" stroke="#666666" points="534.38,-444.75 385.62,-444.75 385.62,-398.5 534.38,-398.5 534.38,-444.75"/>
+<text text-anchor="start" x="393.62" y="-431.25" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
+<text text-anchor="start" x="393.62" y="-418.5" font-family="Helvetica,sans-Serif" font-size="10.00">/include/prismspf/solvers</text>
+<text text-anchor="middle" x="460" y="-405.75" font-family="Helvetica,sans-Serif" font-size="10.00">/solver_base.h</text>
 </a>
 </g>
 </g>
 <!-- Node10&#45;&gt;Node26 -->
-<g id="edge54_Node000010_Node000026" class="edge">
+<g id="edge55_Node000010_Node000026" class="edge">
 <title>Node10&#45;&gt;Node26</title>
-<g id="a_edge54_Node000010_Node000026"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M1070.06,-664.11C919.82,-657.83 633.78,-641.72 601.38,-609.25 557.78,-565.57 568.31,-484.3 576.73,-445.02"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="1069.87,-667.6 1080.01,-664.52 1070.16,-660.61 1069.87,-667.6"/>
+<g id="a_edge55_Node000010_Node000026"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M797.6,-640.75C776.08,-632.2 753.5,-621.66 734,-609.25 663.85,-564.6 667.66,-526.17 598,-480.75 576.12,-466.48 550.15,-454.45 526.67,-445.11"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="796.06,-643.9 806.65,-644.24 798.58,-637.37 796.06,-643.9"/>
 </a>
 </g>
 </g>
@@ -355,18 +364,18 @@
 <g id="Node000030" class="node">
 <title>Node30</title>
 <g id="a_Node000030"><a xlink:href="constraint__manager_8cc.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="947.62,-602.88 777.12,-602.88 777.12,-569.38 947.62,-569.38 947.62,-602.88"/>
-<text text-anchor="start" x="785.12" y="-589.38" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
-<text text-anchor="middle" x="862.38" y="-576.62" font-family="Helvetica,sans-Serif" font-size="10.00">/src/core/constraint_manager.cc</text>
+<polygon fill="white" stroke="#666666" points="1023.25,-602.88 852.75,-602.88 852.75,-569.38 1023.25,-569.38 1023.25,-602.88"/>
+<text text-anchor="start" x="860.75" y="-589.38" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
+<text text-anchor="middle" x="938" y="-576.62" font-family="Helvetica,sans-Serif" font-size="10.00">/src/core/constraint_manager.cc</text>
 </a>
 </g>
 </g>
 <!-- Node10&#45;&gt;Node30 -->
-<g id="edge55_Node000010_Node000030" class="edge">
+<g id="edge56_Node000010_Node000030" class="edge">
 <title>Node10&#45;&gt;Node30</title>
-<g id="a_edge55_Node000010_Node000030"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M1070.6,-643.01C1022.57,-630.12 964.92,-614.65 922.47,-603.26"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="1069.61,-646.37 1080.18,-645.58 1071.43,-639.61 1069.61,-646.37"/>
+<g id="a_edge56_Node000010_Node000030"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M903.33,-635.93C911.28,-624.75 919.89,-612.62 926.54,-603.25"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="900.69,-633.61 897.75,-643.79 906.4,-637.66 900.69,-633.61"/>
 </a>
 </g>
 </g>
@@ -374,37 +383,37 @@
 <g id="Node000031" class="node">
 <title>Node31</title>
 <g id="a_Node000031"><a xlink:href="user__input__parameters_8cc.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="1114.75,-609.25 966,-609.25 966,-563 1114.75,-563 1114.75,-609.25"/>
-<text text-anchor="start" x="974" y="-595.75" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
-<text text-anchor="start" x="974" y="-583" font-family="Helvetica,sans-Serif" font-size="10.00">/src/user_inputs/user_input</text>
-<text text-anchor="middle" x="1040.38" y="-570.25" font-family="Helvetica,sans-Serif" font-size="10.00">_parameters.cc</text>
+<polygon fill="white" stroke="#666666" points="1190.38,-609.25 1041.62,-609.25 1041.62,-563 1190.38,-563 1190.38,-609.25"/>
+<text text-anchor="start" x="1049.62" y="-595.75" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
+<text text-anchor="start" x="1049.62" y="-583" font-family="Helvetica,sans-Serif" font-size="10.00">/src/user_inputs/user_input</text>
+<text text-anchor="middle" x="1116" y="-570.25" font-family="Helvetica,sans-Serif" font-size="10.00">_parameters.cc</text>
 </a>
 </g>
 </g>
 <!-- Node10&#45;&gt;Node31 -->
-<g id="edge57_Node000010_Node000031" class="edge">
+<g id="edge58_Node000010_Node000031" class="edge">
 <title>Node10&#45;&gt;Node31</title>
-<g id="a_edge57_Node000010_Node000031"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M1118.1,-638.67C1103.65,-629.09 1087.77,-618.56 1074.15,-609.52"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="1115.82,-641.36 1126.09,-643.97 1119.69,-635.53 1115.82,-641.36"/>
+<g id="a_edge58_Node000010_Node000031"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M957.86,-641.13C987.62,-630.96 1021.36,-619.44 1050,-609.66"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="956.85,-637.77 948.52,-644.32 959.11,-644.4 956.85,-637.77"/>
 </a>
 </g>
 </g>
 <!-- Node11&#45;&gt;Node8 -->
-<g id="edge49_Node000011_Node000008" class="edge">
+<g id="edge50_Node000011_Node000008" class="edge">
 <title>Node11&#45;&gt;Node8</title>
-<g id="a_edge49_Node000011_Node000008"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M598.55,-567.78C543.89,-555.92 478.75,-540.05 453.38,-527 447.43,-523.94 381.89,-467.35 348.99,-438.8"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="597.69,-571.17 608.2,-569.85 599.16,-564.33 597.69,-571.17"/>
+<g id="a_edge50_Node000011_Node000008"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M429.45,-565.12C400.88,-556.13 369.79,-543.7 344,-527 320.44,-511.74 321.11,-500.33 301,-480.75 285.79,-465.95 267.64,-450.08 254.23,-438.67"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="428.22,-568.4 438.81,-567.95 430.25,-561.7 428.22,-568.4"/>
 </a>
 </g>
 </g>
 <!-- Node11&#45;&gt;Node12 -->
-<g id="edge13_Node000011_Node000012" class="edge">
+<g id="edge14_Node000011_Node000012" class="edge">
 <title>Node11&#45;&gt;Node12</title>
-<g id="a_edge13_Node000011_Node000012"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M769.93,-562.88C881.19,-542.44 918.91,-569.73 1019.38,-527 1064.42,-507.84 1107.39,-469.64 1132.04,-445.15"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="769.56,-559.39 760.41,-564.72 770.89,-566.26 769.56,-559.39"/>
+<g id="a_edge14_Node000011_Node000012"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M560.11,-556.23C572.8,-547.39 586.32,-537.28 598,-527 627.25,-501.26 656.81,-467.23 675.02,-445.14"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="558.14,-553.34 551.86,-561.87 562.09,-559.12 558.14,-553.34"/>
 </a>
 </g>
 </g>
@@ -412,37 +421,37 @@
 <g id="Node000014" class="node">
 <title>Node14</title>
 <g id="a_Node000014"><a xlink:href="mf__operator_8h.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="353.75,-362.5 205,-362.5 205,-316.25 353.75,-316.25 353.75,-362.5"/>
-<text text-anchor="start" x="213" y="-349" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
-<text text-anchor="start" x="213" y="-336.25" font-family="Helvetica,sans-Serif" font-size="10.00">/include/prismspf/solvers</text>
-<text text-anchor="middle" x="279.38" y="-323.5" font-family="Helvetica,sans-Serif" font-size="10.00">/mf_operator.h</text>
+<polygon fill="white" stroke="#666666" points="214.38,-362.5 65.62,-362.5 65.62,-316.25 214.38,-316.25 214.38,-362.5"/>
+<text text-anchor="start" x="73.62" y="-349" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
+<text text-anchor="start" x="73.62" y="-336.25" font-family="Helvetica,sans-Serif" font-size="10.00">/include/prismspf/solvers</text>
+<text text-anchor="middle" x="140" y="-323.5" font-family="Helvetica,sans-Serif" font-size="10.00">/mf_operator.h</text>
 </a>
 </g>
 </g>
 <!-- Node11&#45;&gt;Node14 -->
-<g id="edge16_Node000011_Node000014" class="edge">
+<g id="edge17_Node000011_Node000014" class="edge">
 <title>Node11&#45;&gt;Node14</title>
-<g id="a_edge16_Node000011_Node000014"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M642.98,-556.15C568.36,-503.93 418.86,-399.32 417.38,-398.5 393.02,-385.06 364.92,-372.7 340.45,-362.86"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="640.68,-558.81 650.88,-561.68 644.7,-553.08 640.68,-558.81"/>
+<g id="a_edge17_Node000011_Node000014"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M462.54,-556.86C448.65,-548.2 434.15,-538.01 422,-527 368.59,-478.58 382.05,-439.86 323,-398.5 290.92,-376.03 249.73,-361.94 214.56,-353.28"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="460.37,-559.63 470.74,-561.82 464,-553.65 460.37,-559.63"/>
 </a>
 </g>
 </g>
 <!-- Node11&#45;&gt;Node21 -->
-<g id="edge27_Node000011_Node000021" class="edge">
+<g id="edge28_Node000011_Node000021" class="edge">
 <title>Node11&#45;&gt;Node21</title>
-<g id="a_edge27_Node000011_Node000021"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M765.95,-559.15C798.08,-548.92 834.62,-537.28 865.6,-527.41"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="765.15,-555.73 756.68,-562.1 767.27,-562.4 765.15,-555.73"/>
+<g id="a_edge28_Node000011_Node000021"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M600.31,-560.68C638.68,-549.68 683.55,-536.82 720.54,-526.22"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="599.77,-557.19 591.12,-563.31 601.7,-563.92 599.77,-557.19"/>
 </a>
 </g>
 </g>
 <!-- Node11&#45;&gt;Node26 -->
-<g id="edge47_Node000011_Node000026" class="edge">
+<g id="edge48_Node000011_Node000026" class="edge">
 <title>Node11&#45;&gt;Node26</title>
-<g id="a_edge47_Node000011_Node000026"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M741.69,-556.1C752.03,-548.14 761.41,-538.47 767.38,-527 776.87,-508.77 779.54,-497.32 767.38,-480.75 742.18,-446.42 696.71,-431.82 657.16,-425.84"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="739.79,-553.16 733.65,-561.79 743.83,-558.87 739.79,-553.16"/>
+<g id="a_edge48_Node000011_Node000026"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M457.69,-556.1C447.35,-548.14 437.97,-538.47 432,-527 418.31,-500.71 432.19,-467.11 444.81,-445.24"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="455.54,-558.87 465.73,-561.79 459.58,-553.16 455.54,-558.87"/>
 </a>
 </g>
 </g>
@@ -450,27 +459,27 @@
 <g id="Node000029" class="node">
 <title>Node29</title>
 <g id="a_Node000029"><a xlink:href="dirichlet_8cc.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="758.75,-520.62 610,-520.62 610,-487.12 758.75,-487.12 758.75,-520.62"/>
-<text text-anchor="start" x="618" y="-507.12" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
-<text text-anchor="middle" x="684.38" y="-494.38" font-family="Helvetica,sans-Serif" font-size="10.00">/src/core/dirichlet.cc</text>
+<polygon fill="white" stroke="#666666" points="589.38,-520.62 440.62,-520.62 440.62,-487.12 589.38,-487.12 589.38,-520.62"/>
+<text text-anchor="start" x="448.62" y="-507.12" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
+<text text-anchor="middle" x="515" y="-494.38" font-family="Helvetica,sans-Serif" font-size="10.00">/src/core/dirichlet.cc</text>
 </a>
 </g>
 </g>
 <!-- Node11&#45;&gt;Node29 -->
-<g id="edge48_Node000011_Node000029" class="edge">
+<g id="edge49_Node000011_Node000029" class="edge">
 <title>Node11&#45;&gt;Node29</title>
-<g id="a_edge48_Node000011_Node000029"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M684.38,-551.32C684.38,-540.82 684.38,-529.72 684.38,-521"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="680.88,-551.26 684.38,-561.26 687.88,-551.26 680.88,-551.26"/>
+<g id="a_edge49_Node000011_Node000029"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M515,-551.32C515,-540.82 515,-529.72 515,-521"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="511.5,-551.26 515,-561.26 518.5,-551.26 511.5,-551.26"/>
 </a>
 </g>
 </g>
 <!-- Node12&#45;&gt;Node3 -->
-<g id="edge14_Node000012_Node000003" class="edge">
+<g id="edge15_Node000012_Node000003" class="edge">
 <title>Node12&#45;&gt;Node3</title>
-<g id="a_edge14_Node000012_Node000003"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M1181.25,-389.32C1187.38,-381.07 1193.27,-371.84 1197.38,-362.5 1216.34,-319.33 1216.38,-305.28 1216.38,-258.12 1216.38,-258.12 1216.38,-258.12 1216.38,-173.88 1216.38,-119.57 1184.36,-61.3 1167.1,-33.83"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="1178.65,-386.97 1175.23,-396.99 1184.15,-391.29 1178.65,-386.97"/>
+<g id="a_edge15_Node000012_Node000003"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M691.68,-386.79C690.52,-353.93 689,-302.61 689,-258.12 689,-258.12 689,-258.12 689,-173.88 689,-122.65 689,-61.96 689,-33.71"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="688.17,-386.64 692.04,-396.51 695.17,-386.39 688.17,-386.64"/>
 </a>
 </g>
 </g>
@@ -478,18 +487,18 @@
 <g id="Node000013" class="node">
 <title>Node13</title>
 <g id="a_Node000013"><a xlink:href="grain__reassignment_8cc.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="1188.12,-356.12 1008.62,-356.12 1008.62,-322.62 1188.12,-322.62 1188.12,-356.12"/>
-<text text-anchor="start" x="1016.62" y="-342.62" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
-<text text-anchor="middle" x="1098.38" y="-329.88" font-family="Helvetica,sans-Serif" font-size="10.00">/src/grains/grain_reassignment.cc</text>
+<polygon fill="white" stroke="#666666" points="1094.75,-356.12 915.25,-356.12 915.25,-322.62 1094.75,-322.62 1094.75,-356.12"/>
+<text text-anchor="start" x="923.25" y="-342.62" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
+<text text-anchor="middle" x="1005" y="-329.88" font-family="Helvetica,sans-Serif" font-size="10.00">/src/grains/grain_reassignment.cc</text>
 </a>
 </g>
 </g>
 <!-- Node12&#45;&gt;Node13 -->
-<g id="edge15_Node000012_Node000013" class="edge">
+<g id="edge16_Node000012_Node000013" class="edge">
 <title>Node12&#45;&gt;Node13</title>
-<g id="a_edge15_Node000012_Node000013"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M1131.59,-388.85C1124,-377.76 1115.79,-365.78 1109.43,-356.5"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="1128.66,-390.75 1137.2,-397.02 1134.43,-386.8 1128.66,-390.75"/>
+<g id="a_edge16_Node000012_Node000013"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M778.87,-398.54C830.48,-385.26 895.02,-368.66 941.93,-356.6"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="778.01,-395.15 769.2,-401.03 779.75,-401.92 778.01,-395.15"/>
 </a>
 </g>
 </g>
@@ -497,19 +506,19 @@
 <g id="Node000015" class="node">
 <title>Node15</title>
 <g id="a_Node000015"><a xlink:href="explicit__solver_8h.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="557.75,-280.25 409,-280.25 409,-234 557.75,-234 557.75,-280.25"/>
-<text text-anchor="start" x="417" y="-266.75" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
-<text text-anchor="start" x="417" y="-254" font-family="Helvetica,sans-Serif" font-size="10.00">/include/prismspf/solvers</text>
-<text text-anchor="middle" x="483.38" y="-241.25" font-family="Helvetica,sans-Serif" font-size="10.00">/explicit_solver.h</text>
+<polygon fill="white" stroke="#666666" points="585.38,-280.25 436.62,-280.25 436.62,-234 585.38,-234 585.38,-280.25"/>
+<text text-anchor="start" x="444.62" y="-266.75" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
+<text text-anchor="start" x="444.62" y="-254" font-family="Helvetica,sans-Serif" font-size="10.00">/include/prismspf/solvers</text>
+<text text-anchor="middle" x="511" y="-241.25" font-family="Helvetica,sans-Serif" font-size="10.00">/explicit_solver.h</text>
 </a>
 </g>
 </g>
 <!-- Node14&#45;&gt;Node15 -->
-<g id="edge17_Node000014_Node000015" class="edge">
+<g id="edge18_Node000014_Node000015" class="edge">
 <title>Node14&#45;&gt;Node15</title>
-<g id="a_edge17_Node000014_Node000015"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M347.46,-311.59C372.96,-301.56 401.65,-290.27 426.08,-280.66"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="346.18,-308.34 338.15,-315.25 348.74,-314.85 346.18,-308.34"/>
+<g id="a_edge18_Node000014_Node000015"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M225.75,-322.35C282.94,-311.33 359.69,-295.92 427,-280.25 430.08,-279.53 433.23,-278.78 436.4,-278.01"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="225.23,-318.89 216.07,-324.21 226.55,-325.76 225.23,-318.89"/>
 </a>
 </g>
 </g>
@@ -517,19 +526,19 @@
 <g id="Node000018" class="node">
 <title>Node18</title>
 <g id="a_Node000018"><a xlink:href="linear__solver_8h.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="148.75,-280.25 0,-280.25 0,-234 148.75,-234 148.75,-280.25"/>
-<text text-anchor="start" x="8" y="-266.75" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
-<text text-anchor="start" x="8" y="-254" font-family="Helvetica,sans-Serif" font-size="10.00">/include/prismspf/solvers</text>
-<text text-anchor="middle" x="74.38" y="-241.25" font-family="Helvetica,sans-Serif" font-size="10.00">/linear_solver.h</text>
+<polygon fill="white" stroke="#666666" points="418.38,-280.25 269.62,-280.25 269.62,-234 418.38,-234 418.38,-280.25"/>
+<text text-anchor="start" x="277.62" y="-266.75" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
+<text text-anchor="start" x="277.62" y="-254" font-family="Helvetica,sans-Serif" font-size="10.00">/include/prismspf/solvers</text>
+<text text-anchor="middle" x="344" y="-241.25" font-family="Helvetica,sans-Serif" font-size="10.00">/linear_solver.h</text>
 </a>
 </g>
 </g>
 <!-- Node14&#45;&gt;Node18 -->
-<g id="edge21_Node000014_Node000018" class="edge">
+<g id="edge22_Node000014_Node000018" class="edge">
 <title>Node14&#45;&gt;Node18</title>
-<g id="a_edge21_Node000014_Node000018"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M211.3,-311.73C185.59,-301.66 156.61,-290.32 131.95,-280.66"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="209.73,-314.87 220.32,-315.26 212.28,-308.35 209.73,-314.87"/>
+<g id="a_edge22_Node000014_Node000018"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M208.08,-311.59C233.58,-301.56 262.28,-290.27 286.71,-280.66"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="206.8,-308.34 198.78,-315.25 209.36,-314.85 206.8,-308.34"/>
 </a>
 </g>
 </g>
@@ -537,19 +546,19 @@
 <g id="Node000019" class="node">
 <title>Node19</title>
 <g id="a_Node000019"><a xlink:href="newton__solver_8h.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="436.75,-198 288,-198 288,-151.75 436.75,-151.75 436.75,-198"/>
-<text text-anchor="start" x="296" y="-184.5" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
-<text text-anchor="start" x="296" y="-171.75" font-family="Helvetica,sans-Serif" font-size="10.00">/include/prismspf/solvers</text>
-<text text-anchor="middle" x="362.38" y="-159" font-family="Helvetica,sans-Serif" font-size="10.00">/newton_solver.h</text>
+<polygon fill="white" stroke="#666666" points="332.38,-198 183.62,-198 183.62,-151.75 332.38,-151.75 332.38,-198"/>
+<text text-anchor="start" x="191.62" y="-184.5" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
+<text text-anchor="start" x="191.62" y="-171.75" font-family="Helvetica,sans-Serif" font-size="10.00">/include/prismspf/solvers</text>
+<text text-anchor="middle" x="258" y="-159" font-family="Helvetica,sans-Serif" font-size="10.00">/newton_solver.h</text>
 </a>
 </g>
 </g>
 <!-- Node14&#45;&gt;Node19 -->
-<g id="edge25_Node000014_Node000019" class="edge">
+<g id="edge26_Node000014_Node000019" class="edge">
 <title>Node14&#45;&gt;Node19</title>
-<g id="a_edge25_Node000014_Node000019"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M306.62,-306.83C312.99,-298.53 319.36,-289.34 324.38,-280.25 339.09,-253.57 350.12,-220.06 356.4,-198.32"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="303.94,-304.58 300.46,-314.59 309.42,-308.93 303.94,-304.58"/>
+<g id="a_edge26_Node000014_Node000019"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M82.69,-309.35C72.35,-301.39 62.97,-291.72 57,-280.25 47.51,-262.02 44.65,-250.43 57,-234 72.5,-213.38 132.65,-197.76 183.14,-187.92"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="80.54,-312.12 90.73,-315.04 84.58,-306.41 80.54,-312.12"/>
 </a>
 </g>
 </g>
@@ -557,18 +566,18 @@
 <g id="Node000020" class="node">
 <title>Node20</title>
 <g id="a_Node000020"><a xlink:href="mf__operator_8cc.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="315.75,-273.88 167,-273.88 167,-240.38 315.75,-240.38 315.75,-273.88"/>
-<text text-anchor="start" x="175" y="-260.38" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
-<text text-anchor="middle" x="241.38" y="-247.62" font-family="Helvetica,sans-Serif" font-size="10.00">/src/solvers/mf_operator.cc</text>
+<polygon fill="white" stroke="#666666" points="214.38,-273.88 65.62,-273.88 65.62,-240.38 214.38,-240.38 214.38,-273.88"/>
+<text text-anchor="start" x="73.62" y="-260.38" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
+<text text-anchor="middle" x="140" y="-247.62" font-family="Helvetica,sans-Serif" font-size="10.00">/src/solvers/mf_operator.cc</text>
 </a>
 </g>
 </g>
 <!-- Node14&#45;&gt;Node20 -->
-<g id="edge26_Node000014_Node000020" class="edge">
+<g id="edge27_Node000014_Node000020" class="edge">
 <title>Node14&#45;&gt;Node20</title>
-<g id="a_edge26_Node000014_Node000020"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M264.01,-305.92C258.85,-295.02 253.32,-283.34 249.01,-274.25"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="260.7,-307.11 268.14,-314.65 267.03,-304.12 260.7,-307.11"/>
+<g id="a_edge27_Node000014_Node000020"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M140,-304.57C140,-294.07 140,-282.97 140,-274.25"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="136.5,-304.51 140,-314.51 143.5,-304.51 136.5,-304.51"/>
 </a>
 </g>
 </g>
@@ -576,28 +585,28 @@
 <g id="Node000016" class="node">
 <title>Node16</title>
 <g id="a_Node000016"><a xlink:href="solvers_8h.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="557.75,-115.75 409,-115.75 409,-69.5 557.75,-69.5 557.75,-115.75"/>
-<text text-anchor="start" x="417" y="-102.25" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
-<text text-anchor="start" x="417" y="-89.5" font-family="Helvetica,sans-Serif" font-size="10.00">/include/prismspf/solvers</text>
-<text text-anchor="middle" x="483.38" y="-76.75" font-family="Helvetica,sans-Serif" font-size="10.00">/solvers.h</text>
+<polygon fill="white" stroke="#666666" points="521.38,-115.75 372.62,-115.75 372.62,-69.5 521.38,-69.5 521.38,-115.75"/>
+<text text-anchor="start" x="380.62" y="-102.25" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
+<text text-anchor="start" x="380.62" y="-89.5" font-family="Helvetica,sans-Serif" font-size="10.00">/include/prismspf/solvers</text>
+<text text-anchor="middle" x="447" y="-76.75" font-family="Helvetica,sans-Serif" font-size="10.00">/solvers.h</text>
 </a>
 </g>
 </g>
 <!-- Node15&#45;&gt;Node16 -->
-<g id="edge18_Node000015_Node000016" class="edge">
+<g id="edge19_Node000015_Node000016" class="edge">
 <title>Node15&#45;&gt;Node16</title>
-<g id="a_edge18_Node000015_Node000016"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M483.38,-222.11C483.38,-190.22 483.38,-143.47 483.38,-116.03"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="479.88,-222.02 483.38,-232.02 486.88,-222.02 479.88,-222.02"/>
+<g id="a_edge19_Node000015_Node000016"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M482.48,-224.9C476.21,-216.65 470.19,-207.4 466,-198 454.15,-171.42 449.69,-137.89 448.01,-116.12"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="479.66,-226.97 488.65,-232.58 485.12,-222.59 479.66,-226.97"/>
 </a>
 </g>
 </g>
 <!-- Node16&#45;&gt;Node3 -->
-<g id="edge19_Node000016_Node000003" class="edge">
+<g id="edge20_Node000016_Node000003" class="edge">
 <title>Node16&#45;&gt;Node3</title>
-<g id="a_edge19_Node000016_Node000003"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M569.29,-82.19C702.31,-67.59 955.87,-39.76 1081.7,-25.95"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="569.03,-78.7 559.47,-83.27 569.8,-85.66 569.03,-78.7"/>
+<g id="a_edge20_Node000016_Node000003"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M531.53,-65.82C566.22,-55.23 605.31,-43.3 635.87,-33.97"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="530.91,-62.35 522.37,-68.62 532.96,-69.04 530.91,-62.35"/>
 </a>
 </g>
 </g>
@@ -605,63 +614,63 @@
 <g id="Node000017" class="node">
 <title>Node17</title>
 <g id="a_Node000017"><a xlink:href="solvers_8cc.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="557.75,-33.5 409,-33.5 409,0 557.75,0 557.75,-33.5"/>
-<text text-anchor="start" x="417" y="-20" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
-<text text-anchor="middle" x="483.38" y="-7.25" font-family="Helvetica,sans-Serif" font-size="10.00">/src/solvers/solvers.cc</text>
+<polygon fill="white" stroke="#666666" points="521.38,-33.5 372.62,-33.5 372.62,0 521.38,0 521.38,-33.5"/>
+<text text-anchor="start" x="380.62" y="-20" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
+<text text-anchor="middle" x="447" y="-7.25" font-family="Helvetica,sans-Serif" font-size="10.00">/src/solvers/solvers.cc</text>
 </a>
 </g>
 </g>
 <!-- Node16&#45;&gt;Node17 -->
-<g id="edge20_Node000016_Node000017" class="edge">
+<g id="edge21_Node000016_Node000017" class="edge">
 <title>Node16&#45;&gt;Node17</title>
-<g id="a_edge20_Node000016_Node000017"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M483.38,-57.64C483.38,-49.35 483.38,-40.86 483.38,-33.85"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="479.88,-57.55 483.38,-67.55 486.88,-57.55 479.88,-57.55"/>
+<g id="a_edge21_Node000016_Node000017"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M447,-57.64C447,-49.35 447,-40.86 447,-33.85"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="443.5,-57.55 447,-67.55 450.5,-57.55 443.5,-57.55"/>
 </a>
 </g>
 </g>
 <!-- Node18&#45;&gt;Node16 -->
-<g id="edge24_Node000018_Node000016" class="edge">
+<g id="edge25_Node000018_Node000016" class="edge">
 <title>Node18&#45;&gt;Node16</title>
-<g id="a_edge24_Node000018_Node000016"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M122.94,-228.01C163.72,-205.24 224.03,-173.49 279.38,-151.75 321.19,-135.33 369.48,-121.35 408.58,-111.23"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="121.33,-224.9 114.33,-232.85 124.76,-231.01 121.33,-224.9"/>
+<g id="a_edge25_Node000018_Node000016"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M364.24,-224.19C384.46,-192.29 415.02,-144.07 432.8,-116.03"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="361.53,-221.93 359.13,-232.25 367.44,-225.68 361.53,-221.93"/>
 </a>
 </g>
 </g>
 <!-- Node18&#45;&gt;Node19 -->
-<g id="edge22_Node000018_Node000019" class="edge">
+<g id="edge23_Node000018_Node000019" class="edge">
 <title>Node18&#45;&gt;Node19</title>
-<g id="a_edge22_Node000018_Node000019"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M159.88,-232.3C200.47,-220.99 248.53,-207.6 287.65,-196.7"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="159.07,-228.89 150.37,-234.95 160.95,-235.64 159.07,-228.89"/>
+<g id="a_edge23_Node000018_Node000019"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M311.69,-225.97C301.89,-216.83 291.29,-206.94 282.13,-198.39"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="309.24,-228.47 318.94,-232.74 314.01,-223.36 309.24,-228.47"/>
 </a>
 </g>
 </g>
 <!-- Node19&#45;&gt;Node16 -->
-<g id="edge23_Node000019_Node000016" class="edge">
+<g id="edge24_Node000019_Node000016" class="edge">
 <title>Node19&#45;&gt;Node16</title>
-<g id="a_edge23_Node000019_Node000016"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M405.65,-145.17C420.1,-135.59 435.98,-125.06 449.6,-116.02"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="404.06,-142.03 397.66,-150.47 407.93,-147.86 404.06,-142.03"/>
+<g id="a_edge24_Node000019_Node000016"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M321.71,-146.82C345.18,-136.86 371.49,-125.69 393.92,-116.16"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="320.38,-143.59 312.54,-150.72 323.12,-150.03 320.38,-143.59"/>
 </a>
 </g>
 </g>
 <!-- Node21&#45;&gt;Node2 -->
-<g id="edge33_Node000021_Node000002" class="edge">
+<g id="edge34_Node000021_Node000002" class="edge">
 <title>Node21&#45;&gt;Node2</title>
-<g id="a_edge33_Node000021_Node000002"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M1022.11,-487.31C1082.23,-476.15 1164.38,-460.37 1236.38,-444.75 1239.26,-444.12 1242.2,-443.47 1245.17,-442.81"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="1021.84,-483.81 1012.64,-489.07 1023.11,-490.69 1021.84,-483.81"/>
+<g id="a_edge34_Node000021_Node000002"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M880.79,-491.18C962.64,-479.87 1089.35,-461.97 1199,-444.75 1214.15,-442.37 1230.28,-439.72 1245.83,-437.11"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="880.47,-487.69 871.05,-492.53 881.43,-494.63 880.47,-487.69"/>
 </a>
 </g>
 </g>
 <!-- Node21&#45;&gt;Node12 -->
-<g id="edge34_Node000021_Node000012" class="edge">
+<g id="edge35_Node000021_Node000012" class="edge">
 <title>Node21&#45;&gt;Node12</title>
-<g id="a_edge34_Node000021_Node000012"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M1008.07,-476.36C1035.38,-466.26 1066.21,-454.86 1092.43,-445.16"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="1006.98,-473.03 998.82,-479.78 1009.41,-479.6 1006.98,-473.03"/>
+<g id="a_edge35_Node000021_Node000012"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M757.47,-473.35C745.57,-463.99 732.62,-453.8 721.47,-445.02"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="755.1,-475.94 765.13,-479.37 759.43,-470.44 755.1,-475.94"/>
 </a>
 </g>
 </g>
@@ -669,18 +678,18 @@
 <g id="Node000022" class="node">
 <title>Node22</title>
 <g id="a_Node000022"><a xlink:href="problem_8h.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="1104.62,-273.88 928.12,-273.88 928.12,-240.38 1104.62,-240.38 1104.62,-273.88"/>
-<text text-anchor="start" x="936.12" y="-260.38" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
-<text text-anchor="middle" x="1016.38" y="-247.62" font-family="Helvetica,sans-Serif" font-size="10.00">/include/prismspf/core/problem.h</text>
+<polygon fill="white" stroke="#666666" points="1149.25,-273.88 972.75,-273.88 972.75,-240.38 1149.25,-240.38 1149.25,-273.88"/>
+<text text-anchor="start" x="980.75" y="-260.38" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
+<text text-anchor="middle" x="1061" y="-247.62" font-family="Helvetica,sans-Serif" font-size="10.00">/include/prismspf/core/problem.h</text>
 </a>
 </g>
 </g>
 <!-- Node21&#45;&gt;Node22 -->
-<g id="edge28_Node000021_Node000022" class="edge">
+<g id="edge29_Node000021_Node000022" class="edge">
 <title>Node21&#45;&gt;Node22</title>
-<g id="a_edge28_Node000021_Node000022"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M910.88,-471C905.74,-462.89 901.09,-453.87 898.38,-444.75 892.51,-425.05 891.34,-417.81 898.38,-398.5 903.77,-383.69 971.41,-307.82 1001.78,-274.2"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="907.91,-472.86 916.44,-479.15 913.69,-468.92 907.91,-472.86"/>
+<g id="a_edge29_Node000021_Node000022"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M855.47,-475.65C945.16,-435.23 1103.09,-363.92 1104,-362.5 1122.57,-333.67 1095.66,-295.48 1076.77,-274.2"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="854.21,-472.38 846.53,-479.68 857.08,-478.76 854.21,-472.38"/>
 </a>
 </g>
 </g>
@@ -688,55 +697,55 @@
 <g id="Node000023" class="node">
 <title>Node23</title>
 <g id="a_Node000023"><a xlink:href="refinement__manager_8h.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="914.5,-362.5 734.25,-362.5 734.25,-316.25 914.5,-316.25 914.5,-362.5"/>
-<text text-anchor="start" x="742.25" y="-349" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
-<text text-anchor="start" x="742.25" y="-336.25" font-family="Helvetica,sans-Serif" font-size="10.00">/include/prismspf/core/refinement</text>
-<text text-anchor="middle" x="824.38" y="-323.5" font-family="Helvetica,sans-Serif" font-size="10.00">_manager.h</text>
+<polygon fill="white" stroke="#666666" points="897.12,-362.5 716.88,-362.5 716.88,-316.25 897.12,-316.25 897.12,-362.5"/>
+<text text-anchor="start" x="724.88" y="-349" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
+<text text-anchor="start" x="724.88" y="-336.25" font-family="Helvetica,sans-Serif" font-size="10.00">/include/prismspf/core/refinement</text>
+<text text-anchor="middle" x="807" y="-323.5" font-family="Helvetica,sans-Serif" font-size="10.00">_manager.h</text>
 </a>
 </g>
 </g>
 <!-- Node21&#45;&gt;Node23 -->
-<g id="edge30_Node000021_Node000023" class="edge">
+<g id="edge31_Node000021_Node000023" class="edge">
 <title>Node21&#45;&gt;Node23</title>
-<g id="a_edge30_Node000021_Node000023"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M893.22,-473.45C883.11,-465.06 873.06,-455.31 865.38,-444.75 847.03,-419.57 835.6,-385.09 829.61,-362.78"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="890.86,-476.04 900.87,-479.51 895.2,-470.56 890.86,-476.04"/>
+<g id="a_edge31_Node000021_Node000023"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M797.51,-468.86C799.87,-436.97 803.32,-390.22 805.35,-362.78"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="794.03,-468.54 796.78,-478.77 801.01,-469.06 794.03,-468.54"/>
 </a>
 </g>
 </g>
 <!-- Node21&#45;&gt;Node25 -->
-<g id="edge35_Node000021_Node000025" class="edge">
+<g id="edge36_Node000021_Node000025" class="edge">
 <title>Node21&#45;&gt;Node25</title>
-<g id="a_edge35_Node000021_Node000025"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M955.58,-470.77C960.71,-462.19 966.16,-453.09 970.91,-445.14"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="952.65,-468.84 950.52,-479.22 958.66,-472.44 952.65,-468.84"/>
+<g id="a_edge36_Node000021_Node000025"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M880.62,-481.27C928.89,-469.09 988.73,-453.99 1035.59,-442.16"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="879.86,-477.85 871.02,-483.69 881.58,-484.64 879.86,-477.85"/>
 </a>
 </g>
 </g>
 <!-- Node21&#45;&gt;Node26 -->
-<g id="edge37_Node000021_Node000026" class="edge">
+<g id="edge38_Node000021_Node000026" class="edge">
 <title>Node21&#45;&gt;Node26</title>
-<g id="a_edge37_Node000021_Node000026"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M850.55,-483.42C791.48,-470.03 713.77,-452.41 657.22,-439.59"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="849.73,-486.82 860.26,-485.62 851.28,-480 849.73,-486.82"/>
+<g id="a_edge38_Node000021_Node000026"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M709.32,-482.35C655.42,-469.44 586.52,-452.93 534.82,-440.55"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="708.22,-485.69 718.76,-484.61 709.86,-478.88 708.22,-485.69"/>
 </a>
 </g>
 </g>
 <!-- Node22&#45;&gt;Node3 -->
-<g id="edge29_Node000022_Node000003" class="edge">
+<g id="edge30_Node000022_Node000003" class="edge">
 <title>Node22&#45;&gt;Node3</title>
-<g id="a_edge29_Node000022_Node000003"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M1031.61,-230.19C1060.68,-180.69 1123.3,-74.07 1147.01,-33.69"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="1028.59,-228.41 1026.54,-238.81 1034.63,-231.96 1028.59,-228.41"/>
+<g id="a_edge30_Node000022_Node000003"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M1026.34,-233.92C952.12,-186.36 779.3,-75.61 714.31,-33.97"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="1024.14,-236.66 1034.45,-239.11 1027.92,-230.77 1024.14,-236.66"/>
 </a>
 </g>
 </g>
 <!-- Node23&#45;&gt;Node22 -->
-<g id="edge31_Node000023_Node000022" class="edge">
+<g id="edge32_Node000023_Node000022" class="edge">
 <title>Node23&#45;&gt;Node22</title>
-<g id="a_edge31_Node000023_Node000022"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M888.99,-311.37C918.42,-299.07 952.28,-284.91 977.69,-274.3"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="887.64,-308.14 879.77,-315.22 890.34,-314.6 887.64,-308.14"/>
+<g id="a_edge32_Node000023_Node000022"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M889.16,-312.42C928.85,-299.88 975.25,-285.22 1009.82,-274.3"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="888.35,-309 879.87,-315.35 890.46,-315.68 888.35,-309"/>
 </a>
 </g>
 </g>
@@ -744,81 +753,81 @@
 <g id="Node000024" class="node">
 <title>Node24</title>
 <g id="a_Node000024"><a xlink:href="refinement__manager_8cc.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="909.88,-273.88 734.88,-273.88 734.88,-240.38 909.88,-240.38 909.88,-273.88"/>
-<text text-anchor="start" x="742.88" y="-260.38" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
-<text text-anchor="middle" x="822.38" y="-247.62" font-family="Helvetica,sans-Serif" font-size="10.00">/src/core/refinement_manager.cc</text>
+<polygon fill="white" stroke="#666666" points="894.5,-273.88 719.5,-273.88 719.5,-240.38 894.5,-240.38 894.5,-273.88"/>
+<text text-anchor="start" x="727.5" y="-260.38" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
+<text text-anchor="middle" x="807" y="-247.62" font-family="Helvetica,sans-Serif" font-size="10.00">/src/core/refinement_manager.cc</text>
 </a>
 </g>
 </g>
 <!-- Node23&#45;&gt;Node24 -->
-<g id="edge32_Node000023_Node000024" class="edge">
+<g id="edge33_Node000023_Node000024" class="edge">
 <title>Node23&#45;&gt;Node24</title>
-<g id="a_edge32_Node000023_Node000024"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M823.53,-304.57C823.27,-294.07 822.99,-282.97 822.78,-274.25"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="820.03,-304.6 823.78,-314.51 827.03,-304.42 820.03,-304.6"/>
+<g id="a_edge33_Node000023_Node000024"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M807,-304.57C807,-294.07 807,-282.97 807,-274.25"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="803.5,-304.51 807,-314.51 810.5,-304.51 803.5,-304.51"/>
 </a>
 </g>
 </g>
 <!-- Node25&#45;&gt;Node22 -->
-<g id="edge36_Node000025_Node000022" class="edge">
+<g id="edge37_Node000025_Node000022" class="edge">
 <title>Node25&#45;&gt;Node22</title>
-<g id="a_edge36_Node000025_Node000022"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M988.01,-386.76C990.52,-366.23 994.31,-339.58 999.38,-316.25 1002.5,-301.87 1007.29,-285.83 1010.99,-274.25"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="984.55,-386.22 986.86,-396.56 991.5,-387.04 984.55,-386.22"/>
+<g id="a_edge37_Node000025_Node000022"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M1131.44,-387.87C1140.82,-366.62 1148.13,-338.78 1137,-316.25 1128.02,-298.08 1110.34,-284.03 1094.29,-274.3"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="1128.39,-386.13 1127.23,-396.66 1134.7,-389.15 1128.39,-386.13"/>
 </a>
 </g>
 </g>
 <!-- Node26&#45;&gt;Node3 -->
-<g id="edge45_Node000026_Node000003" class="edge">
+<g id="edge46_Node000026_Node000003" class="edge">
 <title>Node26&#45;&gt;Node3</title>
-<g id="a_edge45_Node000026_Node000003"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M653.94,-392.37C666.72,-384.43 678.71,-374.57 687.38,-362.5 714.87,-324.2 706.38,-305.28 706.38,-258.12 706.38,-258.12 706.38,-258.12 706.38,-173.88 706.38,-95.42 953.6,-47.49 1081.56,-27.94"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="652.27,-389.29 645.36,-397.31 655.77,-395.35 652.27,-389.29"/>
+<g id="a_edge46_Node000026_Node000003"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M545.85,-410.08C577.19,-401.97 610.25,-387.68 632,-362.5 662.82,-326.82 651,-305.28 651,-258.12 651,-258.12 651,-258.12 651,-173.88 651,-121.43 671.49,-61.81 682.38,-33.84"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="545.25,-406.63 536.33,-412.35 546.87,-413.44 545.25,-406.63"/>
 </a>
 </g>
 </g>
 <!-- Node26&#45;&gt;Node14 -->
-<g id="edge43_Node000026_Node000014" class="edge">
+<g id="edge44_Node000026_Node000014" class="edge">
 <title>Node26&#45;&gt;Node14</title>
-<g id="a_edge43_Node000026_Node000014"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M496.95,-398C452,-386.09 397.39,-371.63 354.12,-360.17"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="495.84,-401.33 506.4,-400.5 497.63,-394.56 495.84,-401.33"/>
+<g id="a_edge44_Node000026_Node000014"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M374.51,-399.13C373.67,-398.92 372.83,-398.71 372,-398.5 308.01,-382.46 291.99,-378.54 228,-362.5 223.57,-361.39 219.01,-360.25 214.42,-359.09"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="373.57,-402.5 384.12,-401.54 375.27,-395.71 373.57,-402.5"/>
 </a>
 </g>
 </g>
 <!-- Node26&#45;&gt;Node15 -->
-<g id="edge41_Node000026_Node000015" class="edge">
+<g id="edge42_Node000026_Node000015" class="edge">
 <title>Node26&#45;&gt;Node15</title>
-<g id="a_edge41_Node000026_Node000015"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M516.93,-391.85C505.63,-383.96 495.3,-374.25 488.38,-362.5 473.64,-337.49 475.37,-302.97 478.74,-280.6"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="515.03,-394.79 525.34,-397.24 518.81,-388.9 515.03,-394.79"/>
+<g id="a_edge42_Node000026_Node000015"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M440.05,-387.93C429.81,-366.69 421.65,-338.86 433,-316.25 440.35,-301.61 453.33,-289.72 466.61,-280.6"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="436.91,-389.47 444.63,-396.73 443.11,-386.24 436.91,-389.47"/>
 </a>
 </g>
 </g>
 <!-- Node26&#45;&gt;Node18 -->
-<g id="edge42_Node000026_Node000018" class="edge">
+<g id="edge43_Node000026_Node000018" class="edge">
 <title>Node26&#45;&gt;Node18</title>
-<g id="a_edge42_Node000026_Node000018"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M496.41,-408.9C386.85,-393.78 209.92,-368.69 196.38,-362.5 154.29,-343.27 115.49,-305.09 93.4,-280.63"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="495.89,-412.36 506.28,-410.26 496.85,-405.43 495.89,-412.36"/>
+<g id="a_edge43_Node000026_Node000018"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M437.21,-388.69C414.43,-356.79 380.01,-308.57 359.99,-280.53"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="434.33,-390.69 442.99,-396.8 440.03,-386.63 434.33,-390.69"/>
 </a>
 </g>
 </g>
 <!-- Node26&#45;&gt;Node19 -->
-<g id="edge44_Node000026_Node000019" class="edge">
+<g id="edge45_Node000026_Node000019" class="edge">
 <title>Node26&#45;&gt;Node19</title>
-<g id="a_edge44_Node000026_Node000019"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M520.39,-392.92C504.03,-384.29 486.9,-373.98 472.38,-362.5 434.26,-332.37 425.11,-322.07 400.38,-280.25 384.77,-253.86 373.89,-219.99 367.88,-198.11"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="518.6,-395.94 529.1,-397.39 521.8,-389.71 518.6,-395.94"/>
+<g id="a_edge45_Node000026_Node000019"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M393.43,-393.27C347.33,-370.44 289.35,-333.07 261,-280.25 247.28,-254.69 249.54,-220.31 253.16,-198.12"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="391.78,-396.36 402.31,-397.54 394.82,-390.05 391.78,-396.36"/>
 </a>
 </g>
 </g>
 <!-- Node26&#45;&gt;Node23 -->
-<g id="edge38_Node000026_Node000023" class="edge">
+<g id="edge39_Node000026_Node000023" class="edge">
 <title>Node26&#45;&gt;Node23</title>
-<g id="a_edge38_Node000026_Node000023"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M661.12,-394.51C691.87,-384.32 726.79,-372.74 756.41,-362.91"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="660.26,-391.11 651.87,-397.58 662.46,-397.76 660.26,-391.11"/>
+<g id="a_edge39_Node000026_Node000023"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M546.05,-400.73C597.92,-388.73 663.91,-373.47 716.56,-361.29"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="545.3,-397.31 536.34,-402.97 546.87,-404.13 545.3,-397.31"/>
 </a>
 </g>
 </g>
@@ -826,19 +835,19 @@
 <g id="Node000027" class="node">
 <title>Node27</title>
 <g id="a_Node000027"><a xlink:href="constant__solver_8h.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="659.75,-198 511,-198 511,-151.75 659.75,-151.75 659.75,-198"/>
-<text text-anchor="start" x="519" y="-184.5" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
-<text text-anchor="start" x="519" y="-171.75" font-family="Helvetica,sans-Serif" font-size="10.00">/include/prismspf/solvers</text>
-<text text-anchor="middle" x="585.38" y="-159" font-family="Helvetica,sans-Serif" font-size="10.00">/constant_solver.h</text>
+<polygon fill="white" stroke="#666666" points="623.38,-198 474.62,-198 474.62,-151.75 623.38,-151.75 623.38,-198"/>
+<text text-anchor="start" x="482.62" y="-184.5" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
+<text text-anchor="start" x="482.62" y="-171.75" font-family="Helvetica,sans-Serif" font-size="10.00">/include/prismspf/solvers</text>
+<text text-anchor="middle" x="549" y="-159" font-family="Helvetica,sans-Serif" font-size="10.00">/constant_solver.h</text>
 </a>
 </g>
 </g>
 <!-- Node26&#45;&gt;Node27 -->
-<g id="edge39_Node000026_Node000027" class="edge">
+<g id="edge40_Node000026_Node000027" class="edge">
 <title>Node26&#45;&gt;Node27</title>
-<g id="a_edge39_Node000026_Node000027"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M541.43,-390.61C533.29,-382.48 525.87,-372.99 521.38,-362.5 513.28,-343.61 512.47,-334.78 521.38,-316.25 532.47,-293.17 553.25,-302.24 566.38,-280.25 581.48,-254.94 585.12,-220.5 585.73,-198.22"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="538.9,-393.04 548.62,-397.25 543.65,-387.89 538.9,-393.04"/>
+<g id="a_edge40_Node000026_Node000027"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M452.61,-386.65C449.8,-364.29 450.39,-335.68 466,-316.25 503.02,-270.19 558.32,-327.36 594,-280.25 613.07,-255.08 590.72,-220.6 571.28,-198.28"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="449.14,-387.18 454.15,-396.52 456.06,-386.1 449.14,-387.18"/>
 </a>
 </g>
 </g>
@@ -846,27 +855,27 @@
 <g id="Node000028" class="node">
 <title>Node28</title>
 <g id="a_Node000028"><a xlink:href="solver__base_8cc.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="678.75,-356.12 530,-356.12 530,-322.62 678.75,-322.62 678.75,-356.12"/>
-<text text-anchor="start" x="538" y="-342.62" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
-<text text-anchor="middle" x="604.38" y="-329.88" font-family="Helvetica,sans-Serif" font-size="10.00">/src/solvers/solver_base.cc</text>
+<polygon fill="white" stroke="#666666" points="623.38,-356.12 474.62,-356.12 474.62,-322.62 623.38,-322.62 623.38,-356.12"/>
+<text text-anchor="start" x="482.62" y="-342.62" font-family="Helvetica,sans-Serif" font-size="10.00">/__w/phaseField/phaseField</text>
+<text text-anchor="middle" x="549" y="-329.88" font-family="Helvetica,sans-Serif" font-size="10.00">/src/solvers/solver_base.cc</text>
 </a>
 </g>
 </g>
 <!-- Node26&#45;&gt;Node28 -->
-<g id="edge46_Node000026_Node000028" class="edge">
+<g id="edge47_Node000026_Node000028" class="edge">
 <title>Node26&#45;&gt;Node28</title>
-<g id="a_edge46_Node000026_Node000028"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M591.46,-387.5C594.39,-376.79 597.51,-365.4 599.95,-356.5"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="588.17,-386.24 588.9,-396.81 594.92,-388.09 588.17,-386.24"/>
+<g id="a_edge47_Node000026_Node000028"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M493.02,-390.85C505.92,-379.22 520.2,-366.34 531.11,-356.5"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="491,-387.96 485.92,-397.26 495.69,-393.16 491,-387.96"/>
 </a>
 </g>
 </g>
 <!-- Node27&#45;&gt;Node16 -->
-<g id="edge40_Node000027_Node000016" class="edge">
+<g id="edge41_Node000027_Node000016" class="edge">
 <title>Node27&#45;&gt;Node16</title>
-<g id="a_edge40_Node000027_Node000016"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M547.85,-144.35C535.95,-134.99 523,-124.8 511.84,-116.02"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="545.48,-146.94 555.5,-150.37 549.81,-141.44 545.48,-146.94"/>
+<g id="a_edge41_Node000027_Node000016"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M511.47,-144.35C499.57,-134.99 486.62,-124.8 475.47,-116.02"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="509.1,-146.94 519.13,-150.37 513.43,-141.44 509.1,-146.94"/>
 </a>
 </g>
 </g>

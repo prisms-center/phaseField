@@ -146,9 +146,9 @@ Collaboration diagram for ReadInitialCondition&lt; dim, number &gt;:</div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:a561821d28292ec23df3f5530c9814309" id="r_a561821d28292ec23df3f5530c9814309"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a561821d28292ec23df3f5530c9814309">ReadInitialCondition</a> (std::string _field_name, const <a class="el" href="type__enums_8h.html#a2b0006f00013ab2a87dec51132ccbcdb">TensorRank</a> &amp;_field_type, const <a class="el" href="structInitialConditionFile.html">InitialConditionFile</a> &amp;ic_file, const <a class="el" href="structSpatialDiscretization.html">SpatialDiscretization</a>&lt; dim &gt; &amp;spatial_discretization)</td></tr>
-<tr class="memdesc:a561821d28292ec23df3f5530c9814309"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor.  <br /></td></tr>
-<tr class="separator:a561821d28292ec23df3f5530c9814309"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a33885427f45e571785d11a8ffa7e71db" id="r_a33885427f45e571785d11a8ffa7e71db"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a33885427f45e571785d11a8ffa7e71db">ReadInitialCondition</a> (std::string _field_name, const <a class="el" href="type__enums_8h.html#a2b0006f00013ab2a87dec51132ccbcdb">TensorRank</a> &amp;_field_type, std::shared_ptr&lt; <a class="el" href="classReadFieldBase.html">ReadFieldBase</a>&lt; dim, number &gt; &gt; <a class="el" href="#a13ed06e47530cbf6aa395c3e19358800">reader</a>)</td></tr>
+<tr class="memdesc:a33885427f45e571785d11a8ffa7e71db"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor.  <br /></td></tr>
+<tr class="separator:a33885427f45e571785d11a8ffa7e71db"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2f4b02ecee8d1822620fe2fac717effe" id="r_a2f4b02ecee8d1822620fe2fac717effe"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2f4b02ecee8d1822620fe2fac717effe">vector_value</a> (const dealii::Point&lt; dim &gt; &amp;p, dealii::Vector&lt; number &gt; &amp;value) const override</td></tr>
 <tr class="memdesc:a2f4b02ecee8d1822620fe2fac717effe"><td class="mdescLeft">&#160;</td><td class="mdescRight">Scalar/Vector value.  <br /></td></tr>
 <tr class="separator:a2f4b02ecee8d1822620fe2fac717effe"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -166,8 +166,8 @@ Private Attributes</h2></td></tr>
 <div class="textblock"><div class="compoundTemplParams">template&lt;unsigned int dim, typename number&gt;<br />
 class ReadInitialCondition&lt; dim, number &gt;</div><p>Function for read-in of initial conditions. </p>
 </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
-<a id="a561821d28292ec23df3f5530c9814309" name="a561821d28292ec23df3f5530c9814309"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a561821d28292ec23df3f5530c9814309">&#9670;&#160;</a></span>ReadInitialCondition()</h2>
+<a id="a33885427f45e571785d11a8ffa7e71db" name="a33885427f45e571785d11a8ffa7e71db"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a33885427f45e571785d11a8ffa7e71db">&#9670;&#160;</a></span>ReadInitialCondition()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -187,12 +187,7 @@ template&lt;unsigned int dim, typename number&gt; </div>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="structInitialConditionFile.html">InitialConditionFile</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>ic_file</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">const <a class="el" href="structSpatialDiscretization.html">SpatialDiscretization</a>&lt; dim &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>spatial_discretization</em></span>&#160;)</td>
+          <td class="paramtype">std::shared_ptr&lt; <a class="el" href="classReadFieldBase.html">ReadFieldBase</a>&lt; dim, number &gt; &gt;</td>          <td class="paramname"><span class="paramname"><em>reader</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">

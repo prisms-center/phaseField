@@ -1,5 +1,10 @@
 var NAVTREEINDEX3 =
 {
+"classSystemWide.html#a821763857a67e0352e7fed53e8bc52a4":[8,0,75,2],
+"classSystemWide.html#a8c15962471d26784704650c907101fb4":[8,0,75,1],
+"classTerminalColor.html":[8,0,77],
+"classTerminalColor.html#a037372f2a7d3a2b496155a08b1d86072":[8,0,77,6],
+"classTerminalColor.html#a0db214614c3d59dfc13b9bcd3bb845b3":[8,0,77,19],
 "classTerminalColor.html#a174f58b4601e21d20a81f644de31b737":[8,0,77,22],
 "classTerminalColor.html#a1c74b98b52e0019e9e1a9ef6a1f1eca9":[8,0,77,17],
 "classTerminalColor.html#a2048872beaccdba546644ef03b8a2121":[8,0,77,11],
@@ -244,10 +249,5 @@ var NAVTREEINDEX3 =
 "functions_func_p.html":[8,3,1,12],
 "functions_func_r.html":[8,3,1,13],
 "functions_func_s.html":[8,3,1,14],
-"functions_func_t.html":[8,3,1,15],
-"functions_func_u.html":[8,3,1,16],
-"functions_func_v.html":[8,3,1,17],
-"functions_func_w.html":[8,3,1,18],
-"functions_func_x.html":[8,3,1,19],
-"functions_func_z.html":[8,3,1,20]
+"functions_func_t.html":[8,3,1,15]
 };

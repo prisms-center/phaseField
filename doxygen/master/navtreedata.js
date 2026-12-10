@@ -36,26 +36,26 @@ var NAVTREE =
     ] ],
     [ "Parameters", "parameters.html", null ],
     [ "Applications", "applications.html", [
-      [ "mechanics_eshelby_inclusion", "mechanics_eshelby_inclusion.html", null ],
-      [ "mechanics_plane_strain", "\ref mechanics_plane_strain", null ],
-      [ "mechanics_plane_stress", "\ref mechanics_plane_stress", null ],
-      [ "mechanics_boundary_value_problem", "\ref mechanics_boundary_value_problem", null ],
-      [ "allen_cahn_reaction", "\ref allen_cahn_reaction", null ],
-      [ "blank", "\ref blank", null ],
-      [ "fracture", "\ref fracture", null ],
-      [ "pfhub_benchmarks_2_b", "\ref pfhub_benchmarks_2_b", null ],
-      [ "pfhub_benchmarks_6_a", "\ref pfhub_benchmarks_6_a", null ],
-      [ "pfhub_benchmarks_1_a", "\ref pfhub_benchmarks_1_a", null ],
-      [ "pfhub_benchmarks_7_a_explicit", "\ref pfhub_benchmarks_7_a_explicit", null ],
-      [ "nucleation", "\ref nucleation", null ],
-      [ "coupled_allen_cahn_cahn_hilliard", "\ref coupled_allen_cahn_cahn_hilliard", null ],
-      [ "cahn_hilliard_explicit", "\ref cahn_hilliard_explicit", null ],
-      [ "cahn_hilliard_implicit", "\ref cahn_hilliard_implicit", null ],
-      [ "grain_growth", "\ref grain_growth", null ],
       [ "allen_cahn_explicit", "\ref allen_cahn_explicit", null ],
       [ "allen_cahn_implicit", "\ref allen_cahn_implicit", null ],
+      [ "nucleation", "\ref nucleation", null ],
       [ "laplace", "\ref laplace", null ],
-      [ "alloy_solidification", "\ref alloy_solidification", null ]
+      [ "fracture", "\ref fracture", null ],
+      [ "alloy_solidification", "\ref alloy_solidification", null ],
+      [ "mechanics_plane_strain", "\ref mechanics_plane_strain", null ],
+      [ "mechanics_boundary_value_problem", "\ref mechanics_boundary_value_problem", null ],
+      [ "mechanics_plane_stress", "\ref mechanics_plane_stress", null ],
+      [ "mechanics_eshelby_inclusion", "\ref mechanics_eshelby_inclusion", null ],
+      [ "grain_growth", "\ref grain_growth", null ],
+      [ "allen_cahn_reaction", "\ref allen_cahn_reaction", null ],
+      [ "coupled_allen_cahn_cahn_hilliard", "\ref coupled_allen_cahn_cahn_hilliard", null ],
+      [ "blank", "\ref blank", null ],
+      [ "pfhub_benchmarks_7_a_explicit", "\ref pfhub_benchmarks_7_a_explicit", null ],
+      [ "pfhub_benchmarks_6_a", "\ref pfhub_benchmarks_6_a", null ],
+      [ "pfhub_benchmarks_1_a", "\ref pfhub_benchmarks_1_a", null ],
+      [ "pfhub_benchmarks_2_b", "\ref pfhub_benchmarks_2_b", null ],
+      [ "cahn_hilliard_explicit", "\ref cahn_hilliard_explicit", null ],
+      [ "cahn_hilliard_implicit", "\ref cahn_hilliard_implicit", null ]
     ] ],
     [ "Contact", "contact.html", null ],
     [ "Namespaces", "namespaces.html", [
@@ -100,13 +100,13 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "\ref allen_cahn_explicit",
-"classGroupSolutionHandler.html#aa4ceb6aae94d3dc3fcfc2d4cd7ade7bc",
-"classNucleationManager.html#a4cf6ea096ed7b1291bc2928cd0904bca",
-"classTerminalColor.html#a174f58b4601e21d20a81f644de31b737",
-"functions_func_~.html",
-"solve__block_8h.html#a9ad39c03995e9a9abf3766c96d65cc5da35c33effed98e564ad1bd10ef61d302c",
-"structNucleus.html#a6dbc12c4cf9051bde83641865311cbf3",
-"utilities_8h.html#a29308e85d46b19122900b96a31310a27"
+"classGroupSolutionHandler.html#a8daede9ed1d401c2adae3d291a07e7c0",
+"classNucleationManager.html#a253febf95b10416da010f81aeafcd83e",
+"classSystemWide.html#a821763857a67e0352e7fed53e8bc52a4",
+"functions_func_u.html",
+"solution__output_8h_source.html",
+"structNucleus.html",
+"user__input__parameters_8h_source.html"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

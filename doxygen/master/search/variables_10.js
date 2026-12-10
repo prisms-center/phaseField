@@ -7,7 +7,7 @@ var searchData=
   ['rankfromval_4',['RankFromVal',['../classFieldContainer.html#a82be506c9c01ee130ad8f3a511e0bf42',1,'FieldContainer']]],
   ['read_5fplain_5',['read_plain',['../classMFOperator.html#adcff82ea1e1cf6b47d4beba76908d906',1,'MFOperator']]],
   ['read_5ftime_5ffrom_5ffile_6',['read_time_from_file',['../structFieldInputParameters.html#afbad09322ed2c94de179cd9f582b80ab',1,'FieldInputParameters']]],
-  ['reader_7',['reader',['../classReadInitialCondition.html#a13ed06e47530cbf6aa395c3e19358800',1,'ReadInitialCondition::reader'],['../classReadUnstructuredVTK.html#aae197959e5362d5bf2b2faeb18600b08',1,'ReadUnstructuredVTK::reader']]],
+  ['reader_7',['reader',['../classReadInitialCondition.html#a13ed06e47530cbf6aa395c3e19358800',1,'ReadInitialCondition']]],
   ['reassignment_5fperiod_8',['reassignment_period',['../structGrainReassignmentParameters.html#a37f8885ba6ffec30bbda6192dbf7891b',1,'GrainReassignmentParameters']]],
   ['rectangular_5fmesh_9',['rectangular_mesh',['../structSpatialDiscretization.html#a2c922cba91a622eae21f194453a5d35d',1,'SpatialDiscretization']]],
   ['red_10',['RED',['../classTerminalColor.html#a498b84451de0cf4fb419c5cde2d397f4',1,'TerminalColor']]],
