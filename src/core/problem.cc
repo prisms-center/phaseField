@@ -6,12 +6,16 @@
 
 #include <prismspf/core/dependencies.h>
 #include <prismspf/core/exceptions.h>
+#include <prismspf/core/initial_conditions.h>
 #include <prismspf/core/problem.h>
 #include <prismspf/core/simulation_timer.h>
 #include <prismspf/core/solution_output.h>
 #include <prismspf/core/solve_block.h>
 #include <prismspf/core/system_wide.h>
 #include <prismspf/core/triangulation_manager.h>
+#include <prismspf/core/types.h>
+
+#include <prismspf/field_input/read_field_factory.h>
 
 #include <prismspf/grains/grain_reassignment.h>
 
@@ -21,10 +25,6 @@
 #include <prismspf/user_inputs/user_input_parameters.h>
 
 #include <prismspf/utilities/timer.h>
-
-#include "prismspf/core/initial_conditions.h"
-#include "prismspf/core/types.h"
-#include "prismspf/field_input/read_field_factory.h"
 
 #include <algorithm>
 #include <filesystem>
