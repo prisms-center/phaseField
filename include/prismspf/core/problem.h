@@ -58,6 +58,12 @@ public:
   init_system();
 
   /**
+   * @brief Load initial conditions from files and distribute the values
+   */
+  void
+  read_all_ic_files();
+
+  /**
    * @brief Get the solve context object.
    */
   const SolveContext<dim, degree, number> &
