@@ -138,20 +138,22 @@ private:
         std::vector<ScalarValue> value_terms(num_grains);
         std::vector<ScalarGrad>  gradient_terms(num_grains);
 
+        // Pre-calculate the sum of all order parameters squared
+        ScalarValue sum_op_squared(0.0);
+        for (unsigned int i = 0; i < num_grains; i++)
+          {
+            ni = variable_list.template get_value<Scalar, OldOne>(i);
+            sum_op_squared += ni * ni;
+          }
+
         // Calculate the evolution equations
         for (unsigned int i = 0; i < num_grains; i++)
           {
-            ni          = variable_list.template get_value<Scalar, OldOne>(i);
-            nix         = variable_list.template get_gradient<Scalar, OldOne>(i);
-            f_multiwell = -ni + ni * ni * ni;
-            for (unsigned int j = 0; j < num_grains; j++)
-              {
-                if (i != j)
-                  {
-                    nj = variable_list.template get_value<Scalar, OldOne>(j);
-                    f_multiwell += 2.0 * alpha * ni * nj * nj;
-                  }
-              }
+            ni  = variable_list.template get_value<Scalar, OldOne>(i);
+            nix = variable_list.template get_gradient<Scalar, OldOne>(i);
+            f_multiwell =
+              -ni + (ni * ni * ni) + 2.0 * alpha * ni * (sum_op_squared - ni * ni);
+
             value_terms[i] =
               ni - sim_timer.get_timestep() * kinetic_coef * m_well * f_multiwell;
             gradient_terms[i] = -sim_timer.get_timestep() * kinetic_coef * kappa * nix;
