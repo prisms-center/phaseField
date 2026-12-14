@@ -1,6 +1,5 @@
 var NAVTREEINDEX3 =
 {
-"classSystemWide.html#a821763857a67e0352e7fed53e8bc52a4":[8,0,75,2],
 "classSystemWide.html#a8c15962471d26784704650c907101fb4":[8,0,75,1],
 "classTerminalColor.html":[8,0,77],
 "classTerminalColor.html#a037372f2a7d3a2b496155a08b1d86072":[8,0,77,6],
@@ -249,5 +248,6 @@ var NAVTREEINDEX3 =
 "functions_func_p.html":[8,3,1,12],
 "functions_func_r.html":[8,3,1,13],
 "functions_func_s.html":[8,3,1,14],
-"functions_func_t.html":[8,3,1,15]
+"functions_func_t.html":[8,3,1,15],
+"functions_func_u.html":[8,3,1,16]
 };
