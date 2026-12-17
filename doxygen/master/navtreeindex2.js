@@ -1,5 +1,6 @@
 var NAVTREEINDEX2 =
 {
+"classNucleationManager.html#a253febf95b10416da010f81aeafcd83e":[8,0,44,0],
 "classNucleationManager.html#a4cf6ea096ed7b1291bc2928cd0904bca":[8,0,44,3],
 "classNucleationManager.html#a720ecdfc7c7de043a2ddfebb2afa83bc":[8,0,44,1],
 "classNucleationManager.html#a971405b99065901cfe2b76bc0aad380f":[8,0,44,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX2 =
 "classSolverBase.html#afc156e657894f481305a022c85df3c28":[8,0,72,11],
 "classSystemWide.html":[8,0,75],
 "classSystemWide.html#a17fa96da372ec5f800d469bb35e4d420":[8,0,75,0],
-"classSystemWide.html#a252ac4538dcb3c7633a9dbbda4942380":[8,0,75,3],
-"classSystemWide.html#a821763857a67e0352e7fed53e8bc52a4":[8,0,75,2]
+"classSystemWide.html#a252ac4538dcb3c7633a9dbbda4942380":[8,0,75,3]
 };
