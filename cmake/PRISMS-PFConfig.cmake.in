@@ -130,6 +130,25 @@ find_dependency(
   $ENV{DEAL_II_DIR}
 )
 
+# VTK
+set(PRISMS_PF_WITH_VTK "@PRISMS_PF_WITH_VTK@")
+set(PRISMS_PF_VTK_DIR "@PRISMS_PF_VTK_DIR@")
+set(PRISMS_PF_VTK_SOURCE "@PRISMS_PF_VTK_SOURCE@")
+if(PRISMS_PF_WITH_VTK AND PRISMS_PF_VTK_SOURCE STREQUAL "VTK_DIR")
+  find_dependency(
+    VTK
+    HINTS
+    ${VTK_DIR}
+    $ENV{VTK_DIR}
+    ${PRISMS_PF_VTK_DIR}
+    COMPONENTS
+    CommonCore
+    IOGeometry
+    IOLegacy
+    IOXML
+  )
+endif()
+
 # Caliper
 find_package(
   caliper
